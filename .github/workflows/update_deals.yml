@@ -1,0 +1,45 @@
+name: Update DealPulse Funding Feed
+
+on:
+  # Runs automatically every day at 02:30 UTC (08:00 AM IST)
+  schedule:
+    - cron: '30 2 * * *'
+  # Allows you to click "Run workflow" manually anytime inside GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install --upgrade pip feedparser requests
+
+      - name: Fetch & extract latest funding rounds
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_deals.py
+
+      - name: Commit updated deals.json if changed
+        run: |
+          git config user.name "DealPulse Bot"
+          git config user.email "actions@github.com"
+          if [ -f deals.json ]; then
+            git add deals.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: update daily startup funding deals ($(date -u +'%Y-%m-%d'))"
+              git push
+            else
+              echo "No new changes to deals.json."
+            fi
+          fi
