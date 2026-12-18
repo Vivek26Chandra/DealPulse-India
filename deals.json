@@ -1,8 +1,28 @@
 {
-  "updatedAt": "2026-12-18T03:14:57Z",
+  "updatedAt": "2026-12-18T05:27:34Z",
   "windowDays": 90,
-  "count": 31,
+  "count": 33,
   "deals": [
+    {
+      "id": "sugar-fit",
+      "name": "Sugar.fit",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Series B",
+      "amountUsdM": 17.0,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Bertelsmann India Investments"
+      ],
+      "fundedDate": "2026-12-18",
+      "useOfFunds": "Sugar.fit builds a metabolic health platform and will use the funds to expand diabetes and obesity care solutions.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+        }
+      ]
+    },
     {
       "id": "drip-club",
       "name": "Drip Club",
@@ -157,7 +177,8 @@
       "amountUsdM": 12.62,
       "sector": "DeepTech",
       "leadInvestors": [
-        "Rainmatter Investments"
+        "Rainmatter Investments",
+        "Rainmatter"
       ],
       "fundedDate": "2026-12-16",
       "useOfFunds": "VyomIC builds satellite navigation technologies and will use the funds to manufacture satellites and scale its deep-tech operations.",
@@ -165,6 +186,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRUVZVUExCbjFhaG9RZHdqR0JCOTJVVTZnbTJUelV2SEJXcG1hQkVLZTBzd1U1RUhKQWwzc3JXLV9UdFlzRDI0bUFuRFNIM1ZyZjV3SllxY0NiWHZ2dFQwa0ZqS0hpaGd4THFkOGhOTkNkcFdFVkpPTA?oc=5"
         }
       ]
     },
@@ -205,6 +230,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjN0eFdEUldVb3gwaUtwM1ZFWFRjOGFodWVpcjhBU2pnVG1iQS16UzVacVIzOWpBTkU1emw5V0ppZXNMX01oMGM4Yk1UQ094bTFCY29WTDI1NEYwTEJpYTlBMU1yZk02Z2ZJMmlVS3ZuNlZZWXZsNHZHN1ItWVNKYWh6WW1zdUVLdTIxb1IxR1ltNjFGX2FpUQ?oc=5"
         }
       ]
     },
@@ -225,6 +254,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNandoclVHbWRjY2ZrQUJJTThMb29xZkRNUmdyR1JabU51dUh5bnpROW4xZEZxQkNXak9hNzM4UklyeVlxSXRSVUlHZzVMaURhZ043Tnh1ZVNhNDNXM01Bb3R5MkpCRzVDUTd4MzQyZVFSbzRSZnRaTVJxNTBfMGRzNlkxc3BHempTNTVZOTBB?oc=5"
         }
       ]
     },
@@ -285,6 +318,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0kyWlZTY09yRkxVQnFXWHRGQlpqdUdjbS02OXQ5aWR1UTRWcjZucjJhYTl3VXJWOVNsWEFUQ0dKMXdxYXBsanFmSldRemhCLWQ1VTRPeldBc09WZkhodXBDSm1zQWdzUlh2VjAwZURFRk9IVnRYZnJMb1owZnhnT3NSWnFtZkxYTm1DOU1MOXhEVlBZMUp0YjRoM2dYdw?oc=5"
         }
       ]
     },
@@ -354,6 +391,10 @@
         {
           "name": "YourStory",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZiVEtNa2RiMTUzM3dIQllqN0ZrN1FLN21rZ3hGUzNYMHF3VDZ3T0lPRVB0anpsUUFJclJhbno5MkJfUi1vQklVSFhXdjJTbkhHQ3JUb2VKMnNWaFhTZGNsNFdJdjJxU0dISl94NUpqckJaY3N5UDZUUVJEMG9Vc2lpZzVnN19fQWxjd2h0NlZVQloydUhPSUEzdG5VNlE5YlRpSUdmQTd6eFhy?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3FUQjhySzg0b0paSkVlWVRDQVRMdHRPblQ5TUpaR21sdmpfYjA1dkVDS1M1ajYxWFI4djVQLXp4QTlmb3VweWJnOVhORHF3cTBrcG1nb3A1N1dRcXBRenU5QnRCUjVPcGFUUTBGWllNTDRaWFVmM28zbkhua0VSeEdlczY3U194N1E?oc=5"
         }
       ]
     },
@@ -374,6 +415,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlBPVEdFcmlfRkxZS1VQSHBRWENqUHI0MFpCZ1RqRlFsdHg1MDRyQlhXbkVFQjQzYWMyZEVFd0xwalJIZEJxOHdBeGJGUl91dVZGS0NOVnpPRWMtbFF2RzVHUXplVDZwYXpraTJhZ3JLcWZVTlY3T0RGMl9FN0RyNjlxcWhnQkVOZXVTekxQVF91YTRPQzVmaQ?oc=5"
         }
       ]
     },
@@ -451,11 +496,15 @@
         "Unbound"
       ],
       "fundedDate": "2026-12-11",
-      "useOfFunds": "TBX builds corporate banking infrastructure and will use the capital to scale its platform and expand market reach.",
+      "useOfFunds": "TBX is a fintech startup that has raised $30 million in a Series C funding round led by Unbound to scale its financial technology operations.",
       "sources": [
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFROSHlvWjRzckJfTjQ1eHQ0NUpyeWNxeUJ6THc3VTViOUFwSkhkd0JaaUFTRWpQMWp3bHp3QU1kelB4Y0tsQ2RJeTdLRHRKYWtibEw1X2JDR2tTMElYeV9uUkp6dHpzck5mQXBObHgyaWFCSGlvNmIzX01QS1FTNUFLNDZJOENKakNPNzFMd2VQN3hmejkyOA?oc=5"
         }
       ]
     },
@@ -577,6 +626,26 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaTNUWFQxMU03NnplQTNxb1p5enBmbWFzaVQ3anM5TTAtUEFhOER4MDFxX21fLTlBRU9rVzZtRG9aRk1TcHJmNElzUXdOYWNJMnNyNU9BakxjWVRISFNfRk9IQUVlR1Bibnp0YkxqTHZvX0xwQlVWMVh2NVZ3Y3RDM2pvZWdOc0Jpb1dkMmI2YmVlV2J6LVo0WS1R0gGaAUFVX3lxTE1pM1RYVDExTTc2emVBM3FvWnl6cGZtYXNpVDdqczlNMC1QQWE4RHgwMXFfbV8tOUFFT2tXNm1Eb1pGTVNwcmY0SXNRd05hY0kyc3I1T0FqTGNZVEhIU19GT0hBRWVHUGJuenRiTGpMdm9fTHBCVVYxWHY1VndjdEMzam9lZ05zQmlvV2QyYjZiZWVXYnotWjRZLVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "astrobase",
+      "name": "Astrobase",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 75.0,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Peak XV"
+      ],
+      "fundedDate": "2026-11-30",
+      "useOfFunds": "Astrobase raised $75 million in a Series A funding round led by Peak XV to expand its technological capabilities.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbtIBjAFBVV95cUxOaEQzYlo0QVlQSURSOU4tVVk4RzhZUjV0ekNBLU5Vck1kMUxSNXY5WmFpRGdhc2EzMFlxTWV0SG5XUTNscTRSMHZ0VS1KNmpVcUZBN0xWajBSVkdISkhVbWdtVDFSZkdSTzRxUm5PeFRGSnp1UGVma0puTzItNVNmeTVkU1VTcG1Tbm5xbg?oc=5"
         }
       ]
     },
