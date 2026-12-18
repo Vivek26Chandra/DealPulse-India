@@ -34,15 +34,17 @@ import requests
 OUTPUT_FILE = Path("deals.json")
 MAX_AGE_DAYS = 90
 USD_TO_INR_CR = 8.4  # Matches frontend USD <-> INR Cr conversion
-BATCH_SIZE = 15      # Articles sent per Gemini API request
-REQUEST_TIMEOUT = 25
+BATCH_SIZE = 30      # Larger batches -> only 2-3 fast Gemini API calls total
+MAX_CANDIDATES = 90  # Cap per run so first backfill completes in < 45 seconds
+REQUEST_TIMEOUT = 12 # Fail fast if a publisher RSS feed blocks or stalls
 
 ALLOWED_STAGES = {"Seed", "Pre-Series A", "Series A", "Series B", "Series C"}
 
-# Models tried in order (both supported on Gemini API; override via GEMINI_MODEL)
+# Fastest high-volume free-tier model first; override via GEMINI_MODEL if desired
 DEFAULT_MODELS = [
-    "gemini-4-hydrogen",
     "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
 ]
 
 USER_AGENT = (
@@ -213,9 +215,9 @@ def fetch_candidate_articles(cutoff_dt: datetime) -> List[Dict[str, Any]]:
 
         print(f"  -> {len(entries)} entries scanned, {kept_count} candidate funding articles kept.")
 
-    # Sort newest first and cap to avoid excessive API usage on very noisy days
+    # Sort newest first and cap to keep runs fast and well under free-tier limits
     candidates.sort(key=lambda x: x["published_date"], reverse=True)
-    return candidates[:120]
+    return candidates[:MAX_CANDIDATES]
 
 
 # ==============================================================================
@@ -279,16 +281,20 @@ def call_gemini_extract(api_key: str, batch: List[Dict[str, Any]], models: List[
     last_error = None
     for model in models:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(3):
+        for attempt in range(2):
             try:
+                t0 = time.time()
                 resp = requests.post(
                     endpoint,
                     params={"key": api_key},
                     json=payload,
-                    timeout=45,
+                    timeout=30,
                 )
+                if resp.status_code in (400, 401, 403):
+                    print(f"  [ERROR] {model} returned HTTP {resp.status_code}: {resp.text[:200]}")
+                    return []
                 if resp.status_code in (429, 503):
-                    wait_sec = 4 * (attempt + 1)
+                    wait_sec = 5 * (attempt + 1)
                     print(f"  [WAIT] {model} returned {resp.status_code}; retrying in {wait_sec}s...")
                     time.sleep(wait_sec)
                     continue
@@ -309,6 +315,8 @@ def call_gemini_extract(api_key: str, batch: List[Dict[str, Any]], models: List[
                 raw_text = re.sub(r"\s*```$", "", raw_text)
 
                 parsed = json.loads(raw_text)
+                elapsed = time.time() - t0
+                print(f"  -> {model} parsed batch in {elapsed:.1f}s")
                 if isinstance(parsed, list):
                     return parsed
                 if isinstance(parsed, dict) and isinstance(parsed.get("deals"), list):
@@ -441,6 +449,10 @@ def merge_and_prune(existing_deals: List[Dict[str, Any]], new_deals: List[Dict[s
 # 6. MAIN PIPELINE ENTRYPOINT
 # ==============================================================================
 def main() -> int:
+    # Flush print() logs immediately so GitHub Actions streams live progress
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(line_buffering=True)
+
     api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
     if not api_key:
         print("[ERROR] GEMINI_API_KEY environment variable is missing.", file=sys.stderr)
