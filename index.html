@@ -1078,15 +1078,35 @@
               <div id="signedInEmail" class="text-xs text-slate-600"></div>
               <div class="mt-2 text-[11px] text-emerald-800">All Cold Email &amp; LinkedIn DM buttons are unlocked and pre-configured for this email.</div>
             </div>
-            <div class="flex items-center gap-2">
-              <button type="button" onclick="closeAuthModal()"
-                class="flex-1 py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500">
-                Continue to Tracker
-              </button>
-              <button type="button" onclick="signOutToGuest()"
-                class="px-4 py-2.5 rounded-xl text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100">
-                Sign Out
-              </button>
+
+            <button type="button" onclick="closeAuthModal()"
+              class="w-full py-2.5 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition-colors">
+              Continue to Tracker
+            </button>
+
+            <!-- Two Clear Sign-Out Options -->
+            <div class="space-y-2.5 pt-2 border-t border-slate-200">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Sign Out Options</div>
+
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
+                <button type="button" onclick="signOutToGuest()"
+                  class="w-full py-2 px-3 rounded-lg text-xs font-bold text-slate-800 bg-white border border-slate-300 hover:bg-slate-100 transition-colors">
+                  Sign Out (Keep Board)
+                </button>
+                <p class="text-[11px] text-slate-500 leading-snug">
+                  Ideal on your personal laptop — switches you to Guest Mode and no data will be lost.
+                </p>
+              </div>
+
+              <div class="p-3 rounded-xl bg-rose-50/70 border border-rose-200 space-y-1.5">
+                <button type="button" onclick="signOutAndClearData()"
+                  class="w-full py-2 px-3 rounded-lg text-xs font-bold text-white bg-rose-600 hover:bg-rose-700 transition-colors">
+                  Sign Out &amp; Clear Data
+                </button>
+                <p class="text-[11px] text-rose-700/90 leading-snug">
+                  Ideal on a shared computer — completely wipes your saved board, founder emails/LinkedIn links, custom startups, and personal notes from this browser.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -1462,7 +1482,34 @@
       closeAuthModal();
       renderAll();
       if (APP.activeDrawerDealId) renderDrawerContent();
-      showToast('Signed out to Guest Mode');
+      showToast('Signed out to Guest Mode — your board is kept intact');
+    }
+
+    function signOutAndClearData() {
+      authSession = { mode: 'guest', name: '', email: '', role: '', hasChosen: true };
+      saveAuthSession();
+      // Reset to a clean empty board and persist it so a page refresh stays wiped
+      PERSISTED = {
+        currency: 'USD',
+        emailClientPref: 'gmail_choose',
+        emailPrefConfigured: false,
+        customDeals: [],
+        profile: { myName: '', targetRole: '', hook: '', fromEmail: '' },
+        records: {}
+      };
+      savePersistedState(PERSISTED);
+      APP.activeDrawerDealId = null;
+      APP.currentPage = 1;
+      APP.kanbanPages = { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 };
+      APP.outreachSearch = '';
+      const outreachInput = document.getElementById('outreachSearchInput');
+      if (outreachInput) outreachInput.value = '';
+      syncAuthUI();
+      closeAuthModal();
+      populateSectorDropdown();
+      populateCityDropdown();
+      renderAll();
+      showToast('Signed out & wiped all saved board data from this browser');
     }
 
     function requireSignedInForOutreach() {
