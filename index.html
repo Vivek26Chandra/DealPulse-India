@@ -615,7 +615,7 @@
               <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
                 Personal Outreach CRM
               </span>
-              <span class="text-[11px] text-emerald-200/80 font-medium">Drag cards or use stage selector</span>
+              <span class="text-[11px] text-emerald-200/80 font-medium">Drag cards or use stage selector · 5 cards per list</span>
             </div>
             <h2 id="outreachBannerTitle" class="text-lg sm:text-xl font-extrabold tracking-tight mt-1">My Outreach Pipeline</h2>
             <p class="text-xs text-emerald-100/80 mt-0.5">
@@ -688,7 +688,7 @@
         </div>
       </div>
 
-      <!-- 4 Uniform-Height Colorful Scrollable Kanban Columns -->
+      <!-- 4 Uniform-Height Colorful Kanban Columns (5 cards per page + Next List footer) -->
       <div id="kanbanBoardGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
         <!-- Column 1: To Research (Pink) -->
         <div class="kanban-col flex flex-col rounded-2xl bg-pink-50/80 border border-pink-200/90 shadow-sm overflow-hidden transition-all h-[560px] lg:h-[68vh] min-h-[480px]"
@@ -702,6 +702,7 @@
             <span id="colCount_to_research" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-pink-600 text-white">0</span>
           </div>
           <div id="colCards_to_research" class="flex-1 overflow-y-auto thin-scroll p-3 space-y-3"></div>
+          <div id="colPager_to_research" class="hidden shrink-0 px-3 py-2 bg-pink-100/70 border-t border-pink-200/80 flex items-center justify-between gap-2 text-[11px]"></div>
         </div>
 
         <!-- Column 2: Reached Out (Sky Blue) -->
@@ -716,6 +717,7 @@
             <span id="colCount_reached_out" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-sky-600 text-white">0</span>
           </div>
           <div id="colCards_reached_out" class="flex-1 overflow-y-auto thin-scroll p-3 space-y-3"></div>
+          <div id="colPager_reached_out" class="hidden shrink-0 px-3 py-2 bg-sky-100/70 border-t border-sky-200/80 flex items-center justify-between gap-2 text-[11px]"></div>
         </div>
 
         <!-- Column 3: Follow-Up Due (Orange) -->
@@ -730,6 +732,7 @@
             <span id="colCount_follow_up" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-orange-500 text-white">0</span>
           </div>
           <div id="colCards_follow_up" class="flex-1 overflow-y-auto thin-scroll p-3 space-y-3"></div>
+          <div id="colPager_follow_up" class="hidden shrink-0 px-3 py-2 bg-orange-100/70 border-t border-orange-200/80 flex items-center justify-between gap-2 text-[11px]"></div>
         </div>
 
         <!-- Column 4: Replied / In Talks (Lime) -->
@@ -744,6 +747,7 @@
             <span id="colCount_replied" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-lime-600 text-white">0</span>
           </div>
           <div id="colCards_replied" class="flex-1 overflow-y-auto thin-scroll p-3 space-y-3"></div>
+          <div id="colPager_replied" class="hidden shrink-0 px-3 py-2 bg-lime-100/70 border-t border-lime-200/80 flex items-center justify-between gap-2 text-[11px]"></div>
         </div>
       </div>
 
@@ -1606,6 +1610,8 @@
       activeTab: 'discover', daysWindow: 90, shortlistedOnly: false,
       sortBy: 'date', sortDir: 'desc', outreachSearch: '',
       currentPage: 1, pageSize: 15,
+      kanbanPageSize: 5,
+      kanbanPages: { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 },
       activeDrawerDealId: null, activeDraftTab: 'dm', showProfileEditor: false,
       showPassedTray: false, editingLinkedinCardId: null, editingEmailCardId: null,
       addingContactCardId: null, confirmDeleteDealId: null, draggedDealId: null
@@ -2020,8 +2026,16 @@
     }
 
     // =========================================================================
-    // KANBAN OUTREACH BOARD
+    // KANBAN OUTREACH BOARD (WITH 5-CARDS-PER-COLUMN PAGINATION)
     // =========================================================================
+    function goToKanbanPage(colKey, page) {
+      if (!APP.kanbanPages) APP.kanbanPages = { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 };
+      APP.kanbanPages[colKey] = Math.max(1, page);
+      renderKanbanBoard();
+      const cardsEl = document.getElementById(`colCards_${colKey}`);
+      if (cardsEl) cardsEl.scrollTop = 0;
+    }
+
     function renderKanbanCard(deal) {
       const rec = getRecord(deal.id);
       const activeContact = getActiveContact(rec);
@@ -2194,12 +2208,52 @@
         replied: 'Move startups here once a founder replies or schedules a chat.'
       };
 
+      const colSize = APP.kanbanPageSize || 5;
       ['to_research', 'reached_out', 'follow_up', 'replied'].forEach(colKey => {
         const list = buckets[colKey];
         document.getElementById(`colCount_${colKey}`).textContent = String(list.length);
-        document.getElementById(`colCards_${colKey}`).innerHTML = list.length === 0
-          ? `<div class="h-full min-h-[160px] rounded-xl border border-dashed border-slate-300/80 bg-white/50 p-4 flex flex-col items-center justify-center text-center"><p class="text-[11px] font-medium text-slate-500 leading-relaxed">${placeholders[colKey]}</p></div>`
-          : list.map(renderKanbanCard).join('');
+
+        const cardsEl = document.getElementById(`colCards_${colKey}`);
+        const pagerEl = document.getElementById(`colPager_${colKey}`);
+
+        if (list.length === 0) {
+          cardsEl.innerHTML = `<div class="h-full min-h-[160px] rounded-xl border border-dashed border-slate-300/80 bg-white/50 p-4 flex flex-col items-center justify-center text-center"><p class="text-[11px] font-medium text-slate-500 leading-relaxed">${placeholders[colKey]}</p></div>`;
+          if (pagerEl) pagerEl.classList.add('hidden');
+          return;
+        }
+
+        const totalPages = Math.max(1, Math.ceil(list.length / colSize));
+        let curPage = APP.kanbanPages[colKey] || 1;
+        if (curPage > totalPages) curPage = totalPages;
+        if (curPage < 1) curPage = 1;
+        APP.kanbanPages[colKey] = curPage;
+
+        const startIdx = (curPage - 1) * colSize;
+        const endIdx = Math.min(startIdx + colSize, list.length);
+        const pageSlice = list.slice(startIdx, endIdx);
+
+        cardsEl.innerHTML = pageSlice.map(renderKanbanCard).join('');
+
+        if (pagerEl) {
+          if (totalPages <= 1) {
+            pagerEl.classList.add('hidden');
+          } else {
+            pagerEl.classList.remove('hidden');
+            const prevDis = curPage <= 1;
+            const nextDis = curPage >= totalPages;
+            pagerEl.innerHTML = `
+              <button type="button" onclick="goToKanbanPage('${colKey}', ${curPage - 1})" ${prevDis ? 'disabled' : ''}
+                class="px-2 py-1 rounded-lg font-bold border transition-colors ${prevDis ? 'bg-white/40 text-slate-400 border-slate-200/70 cursor-not-allowed' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-400 hover:text-emerald-700'}">
+                ← Prev
+              </button>
+              <span class="font-bold text-slate-600 tabular-nums">${startIdx + 1}–${endIdx} / ${list.length}</span>
+              <button type="button" onclick="goToKanbanPage('${colKey}', ${curPage + 1})" ${nextDis ? 'disabled' : ''}
+                class="px-2 py-1 rounded-lg font-bold border transition-colors ${nextDis ? 'bg-white/40 text-slate-400 border-slate-200/70 cursor-not-allowed' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-400 hover:text-emerald-700'}">
+                Next →
+              </button>
+            `;
+          }
+        }
       });
 
       if (buckets.passed.length > 0) {
@@ -2428,8 +2482,18 @@
     function toggleShortlistedOnly() { APP.shortlistedOnly = !APP.shortlistedOnly; APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
     function onFilterChange() { APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
     function toggleSort(field) { if (APP.sortBy === field) APP.sortDir = APP.sortDir === 'desc' ? 'asc' : 'desc'; else { APP.sortBy = field; APP.sortDir = 'desc'; } APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
-    function onOutreachSearch(val) { APP.outreachSearch = val || ''; renderKanbanBoard(); }
-    function clearOutreachSearch() { APP.outreachSearch = ''; const i = document.getElementById('outreachSearchInput'); if (i) i.value = ''; renderKanbanBoard(); }
+    function onOutreachSearch(val) {
+      APP.outreachSearch = val || '';
+      APP.kanbanPages = { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 };
+      renderKanbanBoard();
+    }
+    function clearOutreachSearch() {
+      APP.outreachSearch = '';
+      APP.kanbanPages = { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 };
+      const i = document.getElementById('outreachSearchInput');
+      if (i) i.value = '';
+      renderKanbanBoard();
+    }
     function resetFilters() { ['searchInput'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; }); ['stageFilter', 'sectorFilter', 'cityFilter', 'sourceFilter'].forEach(id => { const el = document.getElementById(id); if (el) el.value = 'all'; }); APP.daysWindow = 90; APP.shortlistedOnly = false; APP.sortBy = 'date'; APP.sortDir = 'desc'; APP.currentPage = 1; renderAll(); }
 
     function toggleShortlist(e, dealId) {
@@ -2593,7 +2657,7 @@
       });
       const cid = makeContactId();
       PERSISTED.records[newId] = { shortlisted: shortlistNow, status: 'to_research', activeContactId: cid, contacts: [{ id: cid, name: founderName, role: founderRole, linkedin: founderLinkedin, email: founderEmail, mailSent: false, mailSentDate: '', dmSent: false, dmSentDate: '', lastFollowUpDate: '' }], founderName, founderLinkedin, founderEmail, mailSent: false, mailSentDate: '', dmSent: false, dmSentDate: '', lastFollowUpDate: '', notes };
-      savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); closeAddStartupModal(); APP.currentPage = 1; renderAll();
+      savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); closeAddStartupModal(); APP.currentPage = 1; APP.kanbanPages.to_research = 1; renderAll();
       showToast(`Added ${name}!`);
     }
 
@@ -2615,7 +2679,7 @@
     function exportShortlistCSV() { const list = getAllDeals().filter(d => getRecord(d.id).shortlisted); const csv = [['Startup', 'Stage', 'Amount', 'Status', 'Founders', 'LinkedIn', 'Emails', 'Notes'], ...list.map(d => { const r = getRecord(d.id); return [d.name, d.stage, formatAmount(d.amountUsdM), STATUS_LABELS[getEffectiveKanbanColumn(r)] || r.status, r.contacts.map(c => c.name).filter(Boolean).join('; '), r.contacts.map(c => c.linkedin).filter(Boolean).join('; '), r.contacts.map(c => c.email).filter(Boolean).join('; '), r.notes]; })].map(r => r.map(csvEscape).join(',')).join('\n'); triggerDownload(`dealpulse-outreach-${todayISO()}.csv`, csv, 'text/csv;charset=utf-8;'); showToast(`Exported ${list.length} targets to CSV`); }
     function exportBackupJSON() { triggerDownload(`dealpulse-backup-${todayISO()}.json`, JSON.stringify(PERSISTED, null, 2), 'application/json'); showToast('Downloaded JSON backup'); }
     function triggerImportJSON() { const i = document.getElementById('jsonImportInput'); if (i) { i.value = ''; i.click(); } }
-    function handleImportJSON(e) { const file = e.target.files?.[0]; if (!file) return; const reader = new FileReader(); reader.onload = ev => { try { const parsed = JSON.parse(ev.target.result); if (!parsed || !parsed.records) return showToast('Invalid backup file'); PERSISTED = { ...createDefaultPersistedState(), ...parsed, customDeals: Array.isArray(parsed.customDeals) ? parsed.customDeals : [] }; savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); APP.currentPage = 1; renderAll(); showToast('Restored backup!'); } catch (err) { showToast('Could not parse backup file'); } }; reader.readAsText(file); }
+    function handleImportJSON(e) { const file = e.target.files?.[0]; if (!file) return; const reader = new FileReader(); reader.onload = ev => { try { const parsed = JSON.parse(ev.target.result); if (!parsed || !parsed.records) return showToast('Invalid backup file'); PERSISTED = { ...createDefaultPersistedState(), ...parsed, customDeals: Array.isArray(parsed.customDeals) ? parsed.customDeals : [] }; savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); APP.currentPage = 1; APP.kanbanPages = { to_research: 1, reached_out: 1, follow_up: 1, replied: 1 }; renderAll(); showToast('Restored backup!'); } catch (err) { showToast('Could not parse backup file'); } }; reader.readAsText(file); }
 
     // Init
     document.addEventListener('keydown', (e) => {
