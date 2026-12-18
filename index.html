@@ -374,6 +374,16 @@
               </button>
             </div>
 
+            <!-- Send From Account (routes Gmail drafts to your professional email) -->
+            <div class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-950/70 px-2.5 py-1.5 border border-emerald-700/70"
+              title="Enter your professional Gmail address so drafts always open in that account">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-300/80">From:</span>
+              <input id="outreachFromEmailInput" type="email" placeholder="pro@gmail.com"
+                oninput="updateSenderEmail(this.value, false)"
+                onchange="updateSenderEmail(this.value, true)"
+                class="w-36 sm:w-44 bg-transparent text-[11px] font-semibold text-white placeholder-emerald-200/50 focus:outline-none" />
+            </div>
+
             <!-- Export Shortlist CSV -->
             <button type="button" onclick="exportShortlistCSV()"
               class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-500 hover:bg-emerald-400 text-emerald-950 shadow-sm transition-colors">
@@ -1232,7 +1242,8 @@
         profile: {
           myName: 'Aarav',
           targetRole: 'Product / Founder\'s Office',
-          hook: '3+ years scaling 0-to-1 products and GTM workflows'
+          hook: '3+ years scaling 0-to-1 products and GTM workflows',
+          fromEmail: ''
         },
         records: {
           'kestrel-ai': {
@@ -1846,6 +1857,12 @@
       if (mailtoBtn && gmailBtn) {
         mailtoBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${!isGmail ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
         gmailBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isGmail ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
+      }
+
+      // Sync Send-From professional email input on Outreach Board
+      const fromInput = document.getElementById('outreachFromEmailInput');
+      if (fromInput && document.activeElement !== fromInput) {
+        fromInput.value = PERSISTED.profile.fromEmail || '';
       }
     }
 
@@ -2809,6 +2826,14 @@
                     oninput="updateProfileField('hook', this.value)"
                     class="w-full px-2.5 py-1.5 text-xs bg-white border border-indigo-200 rounded-lg focus:outline-none focus:border-indigo-500" />
                 </div>
+                <div class="sm:col-span-2">
+                  <label class="block text-[10px] font-bold text-indigo-900 mb-1">Send From Email (Professional Gmail Account)</label>
+                  <input type="email" value="${escapeHtml(PERSISTED.profile.fromEmail || '')}" placeholder="e.g. your.professional@gmail.com"
+                    oninput="updateSenderEmail(this.value, false)"
+                    onchange="updateSenderEmail(this.value, true)"
+                    class="w-full px-2.5 py-1.5 text-xs bg-white border border-indigo-200 rounded-lg focus:outline-none focus:border-indigo-500" />
+                  <p class="text-[10px] text-indigo-700/80 mt-1">Used automatically when opening drafts in Gmail (make sure you're signed into this account in your browser).</p>
+                </div>
               </div>
             ` : ''}
 
@@ -2843,7 +2868,7 @@
               </button>
               <button type="button" onclick="openDraftMailto('${deal.id}', 'gmail')"
                 class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition-colors">
-                Proofread in Gmail ↗
+                ${PERSISTED.profile.fromEmail ? `Proofread in Gmail (${escapeHtml(PERSISTED.profile.fromEmail)}) ↗` : 'Proofread in Gmail ↗'}
               </button>
               <button type="button" onclick="openDraftLinkedInDM('${deal.id}')"
                 class="px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition-colors">
@@ -3159,6 +3184,22 @@
       }
     }
 
+    function updateSenderEmail(value, finalize = false) {
+      const cleaned = (value || '').trim();
+      PERSISTED.profile.fromEmail = cleaned;
+      if (finalize && cleaned.includes('@') && PERSISTED.emailClientPref !== 'gmail') {
+        PERSISTED.emailClientPref = 'gmail';
+        showToast(`Switched to Gmail mode — drafts will open in ${cleaned}`);
+      } else if (finalize && cleaned) {
+        showToast(`Gmail drafts will open in ${cleaned}`);
+      }
+      savePersistedState(PERSISTED);
+      renderFilterControlsUI();
+      if (finalize && APP.activeDrawerDealId) {
+        renderDrawerContent();
+      }
+    }
+
     function switchDraftTab(tab) {
       APP.activeDraftTab = tab;
       renderDrawerContent();
@@ -3377,8 +3418,10 @@
 
     function launchEmailCompose(toEmail, subject, body, clientOverride) {
       const client = clientOverride || PERSISTED.emailClientPref || 'mailto';
+      const fromEmail = (PERSISTED.profile.fromEmail || '').trim();
       if (client === 'gmail') {
-        const url = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(toEmail || '')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const authParam = fromEmail ? `authuser=${encodeURIComponent(fromEmail)}&` : '';
+        const url = `https://mail.google.com/mail/?${authParam}view=cm&fs=1&to=${encodeURIComponent(toEmail || '')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         window.open(url, '_blank', 'noopener,noreferrer');
       } else {
         const mailtoUrl = `mailto:${encodeURIComponent(toEmail || '')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
