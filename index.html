@@ -362,15 +362,22 @@
           </div>
 
           <div class="flex items-center gap-2.5 flex-wrap">
-            <!-- Mail App vs Gmail Switcher -->
+            <!-- Email Compose Mode: Choose Gmail Account vs Direct Gmail vs Mail App -->
             <div class="inline-flex items-center rounded-xl bg-emerald-950/70 p-1 border border-emerald-700/70" role="group" aria-label="Email compose preference">
-              <button id="btnPrefMailto" type="button" onclick="setEmailClientPref('mailto')"
+              <button id="btnPrefChoose" type="button" onclick="setEmailClientPref('gmail_choose')"
+                title="Always ask which Google/Gmail account to send from"
                 class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all">
-                Mail App
+                Ask Account
               </button>
               <button id="btnPrefGmail" type="button" onclick="setEmailClientPref('gmail')"
+                title="Open directly in the Gmail account entered in From:"
                 class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all">
                 Gmail
+              </button>
+              <button id="btnPrefMailto" type="button" onclick="setEmailClientPref('mailto')"
+                title="Open your computer's default desktop Mail App"
+                class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all">
+                Mail App
               </button>
             </div>
 
@@ -1237,7 +1244,8 @@
     function createDefaultPersistedState() {
       return {
         currency: 'USD',
-        emailClientPref: 'mailto', // 'mailto' | 'gmail'
+        emailClientPref: 'gmail_choose', // 'gmail_choose' | 'gmail' | 'mailto'
+        emailPrefConfigured: false,
         customDeals: [],
         profile: {
           myName: 'Aarav',
@@ -1380,9 +1388,13 @@
         if (!raw) return createDefaultPersistedState();
         const parsed = JSON.parse(raw);
         const defaults = createDefaultPersistedState();
+        const validPrefs = ['gmail_choose', 'gmail', 'mailto'];
         return {
           currency: parsed.currency === 'INR' ? 'INR' : 'USD',
-          emailClientPref: parsed.emailClientPref === 'gmail' ? 'gmail' : 'mailto',
+          emailClientPref: parsed.emailPrefConfigured && validPrefs.includes(parsed.emailClientPref)
+            ? parsed.emailClientPref
+            : 'gmail_choose',
+          emailPrefConfigured: Boolean(parsed.emailPrefConfigured),
           customDeals: Array.isArray(parsed.customDeals) ? parsed.customDeals : [],
           profile: {
             ...defaults.profile,
@@ -1851,12 +1863,14 @@
       });
 
       // Email client preference toggle on Outreach Board
-      const mailtoBtn = document.getElementById('btnPrefMailto');
+      const chooseBtn = document.getElementById('btnPrefChoose');
       const gmailBtn = document.getElementById('btnPrefGmail');
-      const isGmail = PERSISTED.emailClientPref === 'gmail';
-      if (mailtoBtn && gmailBtn) {
-        mailtoBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${!isGmail ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
-        gmailBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isGmail ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
+      const mailtoBtn = document.getElementById('btnPrefMailto');
+      const pref = PERSISTED.emailClientPref || 'gmail_choose';
+      if (chooseBtn && gmailBtn && mailtoBtn) {
+        chooseBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${pref === 'gmail_choose' ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
+        gmailBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${pref === 'gmail' ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
+        mailtoBtn.className = `px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${pref === 'mailto' ? 'bg-emerald-500 text-emerald-950 shadow-sm' : 'text-emerald-200 hover:text-white'}`;
       }
 
       // Sync Send-From professional email input on Outreach Board
@@ -2862,13 +2876,19 @@
                 class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-white hover:bg-slate-800 transition-colors">
                 Copy Draft
               </button>
+              <button type="button" onclick="openDraftMailto('${deal.id}', 'gmail_choose')"
+                class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition-colors">
+                Choose Gmail Account ↗
+              </button>
+              ${PERSISTED.profile.fromEmail ? `
+                <button type="button" onclick="openDraftMailto('${deal.id}', 'gmail')"
+                  class="px-3 py-1.5 rounded-xl text-xs font-bold bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100 transition-colors">
+                  Gmail (${escapeHtml(PERSISTED.profile.fromEmail)}) ↗
+                </button>
+              ` : ''}
               <button type="button" onclick="openDraftMailto('${deal.id}', 'mailto')"
                 class="px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition-colors">
-                Proofread in Email App ↗
-              </button>
-              <button type="button" onclick="openDraftMailto('${deal.id}', 'gmail')"
-                class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition-colors">
-                ${PERSISTED.profile.fromEmail ? `Proofread in Gmail (${escapeHtml(PERSISTED.profile.fromEmail)}) ↗` : 'Proofread in Gmail ↗'}
+                Email App ↗
               </button>
               <button type="button" onclick="openDraftLinkedInDM('${deal.id}')"
                 class="px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition-colors">
@@ -2970,10 +2990,17 @@
     }
 
     function setEmailClientPref(pref) {
-      PERSISTED.emailClientPref = pref === 'gmail' ? 'gmail' : 'mailto';
+      const validPrefs = ['gmail_choose', 'gmail', 'mailto'];
+      PERSISTED.emailClientPref = validPrefs.includes(pref) ? pref : 'gmail_choose';
+      PERSISTED.emailPrefConfigured = true;
       savePersistedState(PERSISTED);
       renderFilterControlsUI();
-      showToast(`Mail button now opens drafts in ${PERSISTED.emailClientPref === 'gmail' ? 'Gmail Web' : 'your Email App'}`);
+      const labels = {
+        gmail_choose: 'Google Account Chooser (pick your email each time)',
+        gmail: PERSISTED.profile.fromEmail ? `Gmail (${PERSISTED.profile.fromEmail})` : 'Gmail (Account Chooser)',
+        mailto: 'your desktop Email App'
+      };
+      showToast(`Mail buttons now open in ${labels[PERSISTED.emailClientPref]}`);
     }
 
     function setDaysWindow(days) {
@@ -3187,11 +3214,12 @@
     function updateSenderEmail(value, finalize = false) {
       const cleaned = (value || '').trim();
       PERSISTED.profile.fromEmail = cleaned;
-      if (finalize && cleaned.includes('@') && PERSISTED.emailClientPref !== 'gmail') {
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleaned)) {
         PERSISTED.emailClientPref = 'gmail';
-        showToast(`Switched to Gmail mode — drafts will open in ${cleaned}`);
-      } else if (finalize && cleaned) {
-        showToast(`Gmail drafts will open in ${cleaned}`);
+        PERSISTED.emailPrefConfigured = true;
+      }
+      if (finalize && cleaned) {
+        showToast(`Gmail drafts will open directly in ${cleaned}`);
       }
       savePersistedState(PERSISTED);
       renderFilterControlsUI();
@@ -3417,16 +3445,26 @@
     }
 
     function launchEmailCompose(toEmail, subject, body, clientOverride) {
-      const client = clientOverride || PERSISTED.emailClientPref || 'mailto';
+      const client = clientOverride || PERSISTED.emailClientPref || 'gmail_choose';
       const fromEmail = (PERSISTED.profile.fromEmail || '').trim();
-      if (client === 'gmail') {
-        const authParam = fromEmail ? `authuser=${encodeURIComponent(fromEmail)}&` : '';
-        const url = `https://mail.google.com/mail/?${authParam}view=cm&fs=1&to=${encodeURIComponent(toEmail || '')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        window.open(url, '_blank', 'noopener,noreferrer');
-      } else {
+
+      if (client === 'mailto') {
         const mailtoUrl = `mailto:${encodeURIComponent(toEmail || '')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         window.location.href = mailtoUrl;
+        return;
       }
+
+      if (client === 'gmail' && fromEmail) {
+        const directUrl = `https://mail.google.com/mail/u/?authuser=${encodeURIComponent(fromEmail)}&view=cm&fs=1&to=${encodeURIComponent(toEmail || '')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.open(directUrl, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      // Default ('gmail_choose' or Gmail without a saved From: email):
+      // Open Google's official Account Chooser first, then redirect straight into the pre-filled compose draft
+      const composeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(toEmail || '')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const chooserUrl = `https://accounts.google.com/AccountChooser?service=mail&continue=${encodeURIComponent(composeUrl)}`;
+      window.open(chooserUrl, '_blank', 'noopener,noreferrer');
     }
 
     function composeFounderEmail(event, dealId, contactId) {
@@ -3450,7 +3488,10 @@
       const contact = getActiveContact(rec);
       const { subject, body } = parseEmailDraft(area.value, `Congrats on ${deal.name}'s ${deal.stage} round`);
       launchEmailCompose(contact.email || '', subject, body, clientOverride);
-      showToast(`Opened draft in ${clientOverride === 'gmail' ? 'Gmail' : 'Email App'} to proofread`);
+      const label = clientOverride === 'mailto'
+        ? 'Email App'
+        : (clientOverride === 'gmail' && PERSISTED.profile.fromEmail ? `Gmail (${PERSISTED.profile.fromEmail})` : 'Google Account Chooser');
+      showToast(`Opened draft in ${label} to proofread`);
     }
 
     function composeFounderDM(event, dealId, contactId) {
