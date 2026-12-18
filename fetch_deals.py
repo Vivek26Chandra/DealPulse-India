@@ -253,6 +253,7 @@ STRICT EXCLUSION RULES — skip an article completely if:
 For each valid Seed to Series C funding announcement, output an object in a JSON array with these exact keys:
 - "article_index": integer matching the input "index"
 - "name": string (clean startup brand name only, no descriptors)
+- "website": string (the startup's official domain if well-known or mentioned, e.g. "razorpay.com" or "zepto.com", without https://, or "" if unsure)
 - "city": string (Indian HQ city such as "Bengaluru", "Delhi NCR", "Mumbai", "Hyderabad", "Pune", "Chennai", "Jaipur", "Kolkata", or "India" if not mentioned)
 - "stage": one of ["Seed", "Pre-Series A", "Series A", "Series B", "Series C"]
 - "amountUsdM": number in USD Millions rounded to 2 decimals. Convert INR Crores using 1 USD Million = {USD_TO_INR_CR} INR Crore (e.g., ₹42 Cr -> 5.0). Use 0 if undisclosed.
@@ -398,10 +399,21 @@ def merge_and_prune(existing_deals: List[Dict[str, Any]], new_deals: List[Dict[s
         if not investors:
             investors = ["Undisclosed"]
 
+        raw_website = (deal.get("website") or "").strip().lower()
+        raw_website = re.sub(r"^https?://", "", raw_website)
+        raw_website = re.sub(r"^www\.", "", raw_website).split("/")[0].strip()
+        if "." not in raw_website or " " in raw_website:
+            raw_website = ""
+
+        logo_url = (deal.get("logoUrl") or "").strip()
+        if not logo_url and raw_website:
+            logo_url = f"https://www.google.com/s2/favicons?domain={raw_website}&sz=128"
+
         clean_record = {
             "id": deal.get("id") or slugify(name),
             "name": name,
-            "logoUrl": deal.get("logoUrl") or "",
+            "website": raw_website,
+            "logoUrl": logo_url,
             "city": (deal.get("city") or "India").strip(),
             "stage": stage,
             "amountUsdM": amt,
@@ -418,6 +430,11 @@ def merge_and_prune(existing_deals: List[Dict[str, Any]], new_deals: List[Dict[s
             cur = merged[key]
             # Merge sources across YourStory, Inc42, and Entrackr
             cur["sources"] = merge_sources(cur["sources"], clean_record["sources"])
+            # Preserve website & logo if discovered by either source
+            if not cur.get("website") and clean_record["website"]:
+                cur["website"] = clean_record["website"]
+            if not cur.get("logoUrl") and clean_record["logoUrl"]:
+                cur["logoUrl"] = clean_record["logoUrl"]
             # Prefer non-zero funding amount
             if cur["amountUsdM"] <= 0 and clean_record["amountUsdM"] > 0:
                 cur["amountUsdM"] = clean_record["amountUsdM"]
@@ -501,6 +518,7 @@ def main() -> int:
             newly_extracted.append({
                 "id": slugify(item.get("name", "")),
                 "name": (item.get("name") or "").strip(),
+                "website": (item.get("website") or "").strip(),
                 "logoUrl": "",
                 "city": (item.get("city") or "India").strip(),
                 "stage": stage,
