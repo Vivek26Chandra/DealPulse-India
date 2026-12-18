@@ -582,6 +582,12 @@
           </table>
         </div>
 
+        <!-- Discover Pagination Bar (15 startups per page) -->
+        <div id="discoverPagination" class="hidden px-4 py-3 border-t border-slate-100 bg-slate-50/70 flex flex-col sm:flex-row items-center justify-between gap-2.5">
+          <span id="paginationInfo" class="text-xs font-semibold text-slate-500"></span>
+          <div id="paginationControls" class="flex items-center gap-1.5 flex-wrap justify-center"></div>
+        </div>
+
         <!-- Discover Empty State -->
         <div id="discoverEmptyState" class="hidden py-14 px-6 text-center">
           <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto mb-3 text-xl">
@@ -1599,6 +1605,7 @@
     const APP = {
       activeTab: 'discover', daysWindow: 90, shortlistedOnly: false,
       sortBy: 'date', sortDir: 'desc', outreachSearch: '',
+      currentPage: 1, pageSize: 15,
       activeDrawerDealId: null, activeDraftTab: 'dm', showProfileEditor: false,
       showPassedTray: false, editingLinkedinCardId: null, editingEmailCardId: null,
       addingContactCardId: null, confirmDeleteDealId: null, draggedDealId: null
@@ -1745,7 +1752,7 @@
     }
 
     // =========================================================================
-    // FILTERING & DISCOVER TABLE
+    // FILTERING & DISCOVER TABLE (WITH 15-PER-PAGE PAGINATION)
     // =========================================================================
     function populateSectorDropdown() {
       const sel = document.getElementById('sectorFilter');
@@ -1906,16 +1913,46 @@
       if (fromInput && document.activeElement !== fromInput) fromInput.value = PERSISTED.profile.fromEmail || '';
     }
 
+    function goToPage(page) {
+      const totalDeals = getFilteredDeals().length;
+      const totalPages = Math.max(1, Math.ceil(totalDeals / APP.pageSize));
+      APP.currentPage = Math.max(1, Math.min(page, totalPages));
+      renderDiscoverTable();
+      document.getElementById('discoverView')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
     function renderDiscoverTable() {
       const deals = getFilteredDeals();
       const tbody = document.getElementById('discoverTableBody');
       const emptyEl = document.getElementById('discoverEmptyState');
-      document.getElementById('discoverResultsCount').textContent = `Showing ${deals.length} deal${deals.length === 1 ? '' : 's'}`;
+      const countEl = document.getElementById('discoverResultsCount');
+      const pagWrap = document.getElementById('discoverPagination');
+      const pagInfo = document.getElementById('paginationInfo');
+      const pagControls = document.getElementById('paginationControls');
 
-      if (deals.length === 0) { tbody.innerHTML = ''; emptyEl.classList.remove('hidden'); return; }
+      if (deals.length === 0) {
+        countEl.textContent = 'Showing 0 deals';
+        tbody.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        if (pagWrap) pagWrap.classList.add('hidden');
+        return;
+      }
+
       emptyEl.classList.add('hidden');
 
-      tbody.innerHTML = deals.map(deal => {
+      const totalPages = Math.max(1, Math.ceil(deals.length / APP.pageSize));
+      if (APP.currentPage > totalPages) APP.currentPage = totalPages;
+      if (APP.currentPage < 1) APP.currentPage = 1;
+
+      const startIdx = (APP.currentPage - 1) * APP.pageSize;
+      const endIdx = Math.min(startIdx + APP.pageSize, deals.length);
+      const pageDeals = deals.slice(startIdx, endIdx);
+
+      countEl.textContent = totalPages > 1
+        ? `Showing ${startIdx + 1}–${endIdx} of ${deals.length} deals`
+        : `Showing ${deals.length} deal${deals.length === 1 ? '' : 's'}`;
+
+      tbody.innerHTML = pageDeals.map(deal => {
         const rec = getRecord(deal.id);
         const effStatus = getEffectiveKanbanColumn(rec);
         const stageCls = STAGE_STYLES[deal.stage] || 'bg-slate-100 text-slate-700 border-slate-200';
@@ -1954,6 +1991,32 @@
             <td class="py-3.5 pl-3 pr-4"><div class="flex flex-wrap gap-1.5">${sourcesHtml}</div></td>
           </tr>`;
       }).join('');
+
+      if (pagWrap && pagInfo && pagControls) {
+        if (totalPages <= 1) {
+          pagWrap.classList.add('hidden');
+        } else {
+          pagWrap.classList.remove('hidden');
+          pagInfo.textContent = `Page ${APP.currentPage} of ${totalPages} · Showing ${startIdx + 1}–${endIdx} of ${deals.length} startups`;
+
+          const prevDisabled = APP.currentPage <= 1;
+          const nextDisabled = APP.currentPage >= totalPages;
+
+          let btns = `<button type="button" onclick="goToPage(${APP.currentPage - 1})" ${prevDisabled ? 'disabled' : ''}
+            class="px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors ${prevDisabled ? 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed' : 'bg-white text-slate-700 border-slate-200 hover:border-indigo-300 hover:text-indigo-700'}">← Prev</button>`;
+
+          for (let p = 1; p <= totalPages; p++) {
+            const isCur = p === APP.currentPage;
+            btns += `<button type="button" onclick="goToPage(${p})"
+              class="min-w-[32px] px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-colors ${isCur ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-white text-slate-700 border-slate-200 hover:border-indigo-300 hover:text-indigo-700'}">${p}</button>`;
+          }
+
+          btns += `<button type="button" onclick="goToPage(${APP.currentPage + 1})" ${nextDisabled ? 'disabled' : ''}
+            class="px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors ${nextDisabled ? 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed' : 'bg-white text-slate-700 border-slate-200 hover:border-indigo-300 hover:text-indigo-700'}">Next →</button>`;
+
+          pagControls.innerHTML = btns;
+        }
+      }
     }
 
     // =========================================================================
@@ -2357,17 +2420,17 @@
     // =========================================================================
     function renderAll() { renderWorkspaceCards(); renderFilterControlsUI(); renderDiscoverTable(); renderKanbanBoard(); }
     function switchTab(tab) { APP.activeTab = tab === 'outreach' ? 'outreach' : 'discover'; renderAll(); }
-    function jumpToFreshThisWeek(e) { if (e) e.stopPropagation(); APP.activeTab = 'discover'; APP.daysWindow = 7; APP.shortlistedOnly = false; renderAll(); showToast('Filtered Discover to rounds funded in the last 7 days'); }
+    function jumpToFreshThisWeek(e) { if (e) e.stopPropagation(); APP.activeTab = 'discover'; APP.daysWindow = 7; APP.shortlistedOnly = false; APP.currentPage = 1; renderAll(); showToast('Filtered Discover to rounds funded in the last 7 days'); }
     function jumpToFollowUpsDue(e) { if (e) e.stopPropagation(); APP.activeTab = 'outreach'; renderAll(); document.getElementById('colCards_follow_up')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
     function setCurrency(curr) { PERSISTED.currency = curr === 'INR' ? 'INR' : 'USD'; savePersistedState(PERSISTED); renderAll(); if (APP.activeDrawerDealId) renderDrawerContent(); }
     function setEmailClientPref(pref) { PERSISTED.emailClientPref = ['gmail_choose', 'gmail', 'mailto'].includes(pref) ? pref : 'gmail_choose'; PERSISTED.emailPrefConfigured = true; savePersistedState(PERSISTED); renderFilterControlsUI(); showToast('Updated mail delivery preference'); }
-    function setDaysWindow(days) { APP.daysWindow = days; renderFilterControlsUI(); renderDiscoverTable(); }
-    function toggleShortlistedOnly() { APP.shortlistedOnly = !APP.shortlistedOnly; renderFilterControlsUI(); renderDiscoverTable(); }
-    function onFilterChange() { renderFilterControlsUI(); renderDiscoverTable(); }
-    function toggleSort(field) { if (APP.sortBy === field) APP.sortDir = APP.sortDir === 'desc' ? 'asc' : 'desc'; else { APP.sortBy = field; APP.sortDir = 'desc'; } renderFilterControlsUI(); renderDiscoverTable(); }
+    function setDaysWindow(days) { APP.daysWindow = days; APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
+    function toggleShortlistedOnly() { APP.shortlistedOnly = !APP.shortlistedOnly; APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
+    function onFilterChange() { APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
+    function toggleSort(field) { if (APP.sortBy === field) APP.sortDir = APP.sortDir === 'desc' ? 'asc' : 'desc'; else { APP.sortBy = field; APP.sortDir = 'desc'; } APP.currentPage = 1; renderFilterControlsUI(); renderDiscoverTable(); }
     function onOutreachSearch(val) { APP.outreachSearch = val || ''; renderKanbanBoard(); }
     function clearOutreachSearch() { APP.outreachSearch = ''; const i = document.getElementById('outreachSearchInput'); if (i) i.value = ''; renderKanbanBoard(); }
-    function resetFilters() { ['searchInput'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; }); ['stageFilter', 'sectorFilter', 'cityFilter', 'sourceFilter'].forEach(id => { const el = document.getElementById(id); if (el) el.value = 'all'; }); APP.daysWindow = 90; APP.shortlistedOnly = false; APP.sortBy = 'date'; APP.sortDir = 'desc'; renderAll(); }
+    function resetFilters() { ['searchInput'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; }); ['stageFilter', 'sectorFilter', 'cityFilter', 'sourceFilter'].forEach(id => { const el = document.getElementById(id); if (el) el.value = 'all'; }); APP.daysWindow = 90; APP.shortlistedOnly = false; APP.sortBy = 'date'; APP.sortDir = 'desc'; APP.currentPage = 1; renderAll(); }
 
     function toggleShortlist(e, dealId) {
       if (e) e.stopPropagation();
@@ -2530,7 +2593,7 @@
       });
       const cid = makeContactId();
       PERSISTED.records[newId] = { shortlisted: shortlistNow, status: 'to_research', activeContactId: cid, contacts: [{ id: cid, name: founderName, role: founderRole, linkedin: founderLinkedin, email: founderEmail, mailSent: false, mailSentDate: '', dmSent: false, dmSentDate: '', lastFollowUpDate: '' }], founderName, founderLinkedin, founderEmail, mailSent: false, mailSentDate: '', dmSent: false, dmSentDate: '', lastFollowUpDate: '', notes };
-      savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); closeAddStartupModal(); renderAll();
+      savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); closeAddStartupModal(); APP.currentPage = 1; renderAll();
       showToast(`Added ${name}!`);
     }
 
@@ -2552,7 +2615,7 @@
     function exportShortlistCSV() { const list = getAllDeals().filter(d => getRecord(d.id).shortlisted); const csv = [['Startup', 'Stage', 'Amount', 'Status', 'Founders', 'LinkedIn', 'Emails', 'Notes'], ...list.map(d => { const r = getRecord(d.id); return [d.name, d.stage, formatAmount(d.amountUsdM), STATUS_LABELS[getEffectiveKanbanColumn(r)] || r.status, r.contacts.map(c => c.name).filter(Boolean).join('; '), r.contacts.map(c => c.linkedin).filter(Boolean).join('; '), r.contacts.map(c => c.email).filter(Boolean).join('; '), r.notes]; })].map(r => r.map(csvEscape).join(',')).join('\n'); triggerDownload(`dealpulse-outreach-${todayISO()}.csv`, csv, 'text/csv;charset=utf-8;'); showToast(`Exported ${list.length} targets to CSV`); }
     function exportBackupJSON() { triggerDownload(`dealpulse-backup-${todayISO()}.json`, JSON.stringify(PERSISTED, null, 2), 'application/json'); showToast('Downloaded JSON backup'); }
     function triggerImportJSON() { const i = document.getElementById('jsonImportInput'); if (i) { i.value = ''; i.click(); } }
-    function handleImportJSON(e) { const file = e.target.files?.[0]; if (!file) return; const reader = new FileReader(); reader.onload = ev => { try { const parsed = JSON.parse(ev.target.result); if (!parsed || !parsed.records) return showToast('Invalid backup file'); PERSISTED = { ...createDefaultPersistedState(), ...parsed, customDeals: Array.isArray(parsed.customDeals) ? parsed.customDeals : [] }; savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); renderAll(); showToast('Restored backup!'); } catch (err) { showToast('Could not parse backup file'); } }; reader.readAsText(file); }
+    function handleImportJSON(e) { const file = e.target.files?.[0]; if (!file) return; const reader = new FileReader(); reader.onload = ev => { try { const parsed = JSON.parse(ev.target.result); if (!parsed || !parsed.records) return showToast('Invalid backup file'); PERSISTED = { ...createDefaultPersistedState(), ...parsed, customDeals: Array.isArray(parsed.customDeals) ? parsed.customDeals : [] }; savePersistedState(PERSISTED); populateSectorDropdown(); populateCityDropdown(); APP.currentPage = 1; renderAll(); showToast('Restored backup!'); } catch (err) { showToast('Could not parse backup file'); } }; reader.readAsText(file); }
 
     // Init
     document.addEventListener('keydown', (e) => {
