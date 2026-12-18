@@ -13,6 +13,7 @@ permissions:
 jobs:
   fetch-and-update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,7 +29,7 @@ jobs:
       - name: Fetch & extract latest funding rounds
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python fetch_deals.py
+        run: python -u fetch_deals.py
 
       - name: Commit updated deals.json if changed
         run: |
