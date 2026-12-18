@@ -1,0 +1,645 @@
+{
+  "updatedAt": "2026-12-18T03:14:57Z",
+  "windowDays": 90,
+  "count": 31,
+  "deals": [
+    {
+      "id": "drip-club",
+      "name": "Drip Club",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 9.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "Men's fashion startup Drip Club raised $9 Mn in a seed funding round to fuel its growth and scale operations.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "rio-innobev",
+      "name": "Rio Innobev",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Pre-Series A",
+      "amountUsdM": 4.5,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "S.R. Foundation"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "Rio Innobev produces RIO-branded beverages and will use the funds to support business expansion and growth.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954"
+        }
+      ]
+    },
+    {
+      "id": "jewelbox",
+      "name": "Jewelbox",
+      "logoUrl": "",
+      "city": "Kolkata",
+      "stage": "Series A",
+      "amountUsdM": 3.9,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Physis Capital"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "Jewelbox is a lab-grown diamond jewellery brand utilizing Series A funds led by Physis Capital to expand its retail footprint.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504"
+        }
+      ]
+    },
+    {
+      "id": "plutas-ai",
+      "name": "Plutas.ai",
+      "logoUrl": "",
+      "city": "Hyderabad",
+      "stage": "Seed",
+      "amountUsdM": 1.49,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Next Bharat Ventures"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "Plutas.ai builds climate-risk intelligence tools and plans to use seed capital to develop parametric insurance products and expand partnerships.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
+        }
+      ]
+    },
+    {
+      "id": "hylan-power-one",
+      "name": "Hylan Power One",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 1.19,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "YourNest Venture Capital"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "Hylan Power One builds clean energy solutions and will use the funds to complete its 5 kW prototype and upgrade manufacturing.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053"
+        }
+      ]
+    },
+    {
+      "id": "incore-semiconductors",
+      "name": "InCore Semiconductors",
+      "logoUrl": "",
+      "city": "Chennai",
+      "stage": "Series A",
+      "amountUsdM": 0.0,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "ENRISSION INDIA CAPITAL",
+        "Peak XV Partners"
+      ],
+      "fundedDate": "2026-12-17",
+      "useOfFunds": "InCore Semiconductors designs semiconductor processors and will use Series A funds to expand beyond RISC-V core IP and build full-system solutions.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
+        }
+      ]
+    },
+    {
+      "id": "green-aero",
+      "name": "Green Aero",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Series A",
+      "amountUsdM": 16.15,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Crane Ventures"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "Green Aero builds aerospace technologies and raised Series A funding to scale its operations and product development.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245"
+        }
+      ]
+    },
+    {
+      "id": "vyomic",
+      "name": "VyomIC",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 12.62,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Rainmatter Investments"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "VyomIC builds satellite navigation technologies and will use the funds to manufacture satellites and scale its deep-tech operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128"
+        }
+      ]
+    },
+    {
+      "id": "aktoria-robotics",
+      "name": "Aktoria Robotics",
+      "logoUrl": "",
+      "city": "Delhi NCR",
+      "stage": "Seed",
+      "amountUsdM": 6.0,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Accel"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "Aktoria Robotics builds industrial automation solutions and will use the capital to expand its Noida facility and strengthen its workforce.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+        }
+      ]
+    },
+    {
+      "id": "dynolt",
+      "name": "Dynolt",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Pre-Series A",
+      "amountUsdM": 5.0,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Transition VC"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "Dynolt designs power electronics and will use the capital to strengthen R&D capabilities, advance power conversion technologies, and scale manufacturing.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
+        }
+      ]
+    },
+    {
+      "id": "kello",
+      "name": "Kello",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 3.71,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Peak XV"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "Kello has built an AI-powered people search platform and will use the funds for global expansion and further product development.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+        }
+      ]
+    },
+    {
+      "id": "spacerelays",
+      "name": "SpaceRelays",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 1.02,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Campus Fund"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "SpaceRelays builds optical communication terminals for satellites and plans to use the funds for hardware prototyping, tech validation, and team expansion.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+        }
+      ]
+    },
+    {
+      "id": "solara",
+      "name": "SOLARA",
+      "logoUrl": "",
+      "city": "Hyderabad",
+      "stage": "Seed",
+      "amountUsdM": 29.76,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Faering Capital"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "SOLARA is a home and kitchen appliances brand using funds to enter new product categories, scale R&D manufacturing, and expand offline.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157"
+        }
+      ]
+    },
+    {
+      "id": "astrm-intelligence-labs",
+      "name": "ASTRM Intelligence Labs",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 8.3,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Elevation Capital"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "ASTRM Intelligence Labs builds a battlefield AI platform and will use the capital to strengthen core research and expand engineering teams.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/astrm-intelligence-labs-raises-83-mn-led-by-elevation-capital-12910817"
+        }
+      ]
+    },
+    {
+      "id": "kara",
+      "name": "Kara",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 8.2,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Initialized Capital",
+        "Y Combinator"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "Kara develops diamond-based semiconductor technologies and will use the seed funding to expand diamond growth and semiconductor device research.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/y-combinator-backed-kara-raises-82-mn-seed-funding-from-initialized-capital-12910554"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XclVNVUU2c1pFRGpDWG9VQ0JmczFjM3lpbThHS0FuQlRZMENHVkhkWE12RWZZbGp5YmFOTU0tNTRlR1B5MWdPLXBYSmdyUzB2T3ZFRktlTWdSUldiRUNfU2ZLZndmM0cwTmVCUzFiMUZveWtBazVacU9XWGhZcWs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "unmannd",
+      "name": "Unmannd",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 5.2,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Accel"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "Unmannd is a defence technology startup that raised this seed round to advance its proprietary technology and expand operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+        }
+      ]
+    },
+    {
+      "id": "creme-castle",
+      "name": "Creme Castle",
+      "logoUrl": "",
+      "city": "Delhi NCR",
+      "stage": "Series A",
+      "amountUsdM": 5.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Sharrp Ventures"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "Creme Castle is a homegrown dessert brand that will use the Series A funding to build a multi-city presence and expand its operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/sharrp-ventures-leads-5-mn-series-a-round-in-dessert-brand-creme-castle-12909512"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWZiVEtNa2RiMTUzM3dIQllqN0ZrN1FLN21rZ3hGUzNYMHF3VDZ3T0lPRVB0anpsUUFJclJhbno5MkJfUi1vQklVSFhXdjJTbkhHQ3JUb2VKMnNWaFhTZGNsNFdJdjJxU0dISl94NUpqckJaY3N5UDZUUVJEMG9Vc2lpZzVnN19fQWxjd2h0NlZVQloydUhPSUEzdG5VNlE5YlRpSUdmQTd6eFhy?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "humanizetech-ai",
+      "name": "humanizetech.ai",
+      "logoUrl": "",
+      "city": "Delhi NCR",
+      "stage": "Seed",
+      "amountUsdM": 2.98,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "IAN Alpha Fund"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "humanizetech.ai is an enterprise AI startup that will use the funds to strengthen AI capabilities, develop products, and expand globally.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822"
+        }
+      ]
+    },
+    {
+      "id": "plush-miles",
+      "name": "Plush Miles",
+      "logoUrl": "",
+      "city": "Delhi NCR",
+      "stage": "Seed",
+      "amountUsdM": 0.0,
+      "sector": "Logistics",
+      "leadInvestors": [
+        "Climate Angels"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "Plush Miles operates a premium electric mobility service and will use the funds to expand its fleet, strengthen its tech platform, and enter new markets.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426"
+        }
+      ]
+    },
+    {
+      "id": "eloelo-group",
+      "name": "EloElo Group",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series C",
+      "amountUsdM": 80.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Hornbill Capital",
+        "NBCUniversal"
+      ],
+      "fundedDate": "2026-12-14",
+      "useOfFunds": "EloElo Group builds a consumer AI and entertainment platform, utilizing Series C funds to scale operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081"
+        }
+      ]
+    },
+    {
+      "id": "freefly",
+      "name": "FreeFly",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 2.2,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "OTP Ventures",
+        "Centre Court Capital"
+      ],
+      "fundedDate": "2026-12-14",
+      "useOfFunds": "FreeFly is a fitness startup that will utilize the pre-seed proceeds for product development and growth.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
+        }
+      ]
+    },
+    {
+      "id": "tbx",
+      "name": "TBX",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series C",
+      "amountUsdM": 30.0,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Unbound"
+      ],
+      "fundedDate": "2026-12-11",
+      "useOfFunds": "TBX builds corporate banking infrastructure and will use the capital to scale its platform and expand market reach.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855"
+        }
+      ]
+    },
+    {
+      "id": "qpiai",
+      "name": "QpiAI",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 5.95,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Pennives Venture"
+      ],
+      "fundedDate": "2026-12-11",
+      "useOfFunds": "QpiAI builds quantum computing and artificial intelligence solutions and will use the funds for product development and operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843"
+        }
+      ]
+    },
+    {
+      "id": "zfunds",
+      "name": "ZFunds",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 5.95,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Elevation Capital"
+      ],
+      "fundedDate": "2026-12-11",
+      "useOfFunds": "ZFunds operates a wealth management platform and will use the proceeds to expand its AI capabilities and grow operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819"
+        }
+      ]
+    },
+    {
+      "id": "anubal-fusion",
+      "name": "Anubal Fusion",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.98,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Rainmatter",
+        "Speciale Invest"
+      ],
+      "fundedDate": "2026-12-03",
+      "useOfFunds": "Anubal Fusion builds deep-tech solutions and will use the funds to advance its core technology and R&D.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLdIBvAFBVV95cUxQUHMzcnZRdnZxUjdZclZzSDd0ZUVUNnJjZTVQNVpweWR3TjI0Y3NpSXRmcHdiWUlrSHR5R3hVMi02Tmk3Z0d4al9OLWV5clJfeWxiTm0yNWdEZlpBWE9seE1tZmlIa2pfZDlXQkxULVJsZEZDR0J4dmZobmxRNWZoRXJkNlRpLWo5a3hMTkFBdVk1aHVPLVZyZUFUVDRjd1VrZTlhczBhLVAwa0xWVk1yR0NSem5ldlQ1YWtKLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "vedanova",
+      "name": "VedaNova",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.2,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-02",
+      "useOfFunds": "VedaNova builds consumer products and will use the pre-seed capital for initial growth and product rollout.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGxwYkllakptbUlOanlCODVwTmpNX05jVjdIaTFDT2ZRQ0lpNmQwU2FCT3JhVkVGOThJcEZUczdlWTVXZ3ZpRmFXMjBHY0hrVHRnSkpfVWhya2V3Z0J2c2FQNU9JUzlUelBxXzhRamlBamE4TmRzdVNwLTM5OW9YT1U3dzZqVGhxeEZwWXFiZUQ1ZjBpQkJCN0htY9IBmwFBVV95cUxPTGxwYkllakptbUlOanlCODVwTmpNX05jVjdIaTFDT2ZRQ0lpNmQwU2FCT3JhVkVGOThJcEZUczdlWTVXZ3ZpRmFXMjBHY0hrVHRnSkpfVWhya2V3Z0J2c2FQNU9JUzlUelBxXzhRamlBamE4TmRzdVNwLTM5OW9YT1U3dzZqVGhxeEZwWXFiZUQ1ZjBpQkJCN0htYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "soket-ai",
+      "name": "Soket AI",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 27.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-01",
+      "useOfFunds": "Soket AI develops artificial intelligence solutions and will use the seed funding to scale its AI infrastructure and team.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUkRVMnpqTS03UEZ1NTBraFdoTk5OTENfNjdxbTlMNWc1UnoySkUxeFZzWTlMTWw4VlBtVGwxWGxjNExKZXdRXzc1aldMUldEbW92UDJjVnhGLURQckc3WjhOQWRGLWNUOHhIcTVoNkpoSmRNdVHSAXZBVV95cUxPVlJEVTJ6ak0tN1BGdTUwa2hXaE5OTkxDXzY3cW05TDVnNVJ6MkpFMXhWc1k5TE1sOFZQbVRsMVhsYzRMSmV3UV83NWpXTFJXRG1vdlAyY1Z4Ri1EUHJHN1o4TkFkRi1jVDh4SHE1aDZKaEpkTXVR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "neuralgarage",
+      "name": "NeuralGarage",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 3.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Navam Capital"
+      ],
+      "fundedDate": "2026-12-01",
+      "useOfFunds": "NeuralGarage builds AI-based video localization technology and plans to use the Series A funds for product development and market expansion.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaTNUWFQxMU03NnplQTNxb1p5enBmbWFzaVQ3anM5TTAtUEFhOER4MDFxX21fLTlBRU9rVzZtRG9aRk1TcHJmNElzUXdOYWNJMnNyNU9BakxjWVRISFNfRk9IQUVlR1Bibnp0YkxqTHZvX0xwQlVWMVh2NVZ3Y3RDM2pvZWdOc0Jpb1dkMmI2YmVlV2J6LVo0WS1R0gGaAUFVX3lxTE1pM1RYVDExTTc2emVBM3FvWnl6cGZtYXNpVDdqczlNMC1QQWE4RHgwMXFfbV8tOUFFT2tXNm1Eb1pGTVNwcmY0SXNRd05hY0kyc3I1T0FqTGNZVEhIU19GT0hBRWVHUGJuenRiTGpMdm9fTHBCVVYxWHY1VndjdEMzam9lZ05zQmlvV2QyYjZiZWVXYnotWjRZLVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ripik-ai",
+      "name": "Ripik.ai",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 14.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Gaja Capital"
+      ],
+      "fundedDate": "2026-11-30",
+      "useOfFunds": "Ripik.ai provides AI-driven manufacturing optimization software and will use the funds to scale its operations and technology.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "name": "Origin",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 20.0,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Accel",
+        "Zacua Ventures"
+      ],
+      "fundedDate": "2026-10-15",
+      "useOfFunds": "Origin builds construction robotics and plans to use the funding to advance its technological capabilities and expand deployment.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU1WYXVNTWxoVGU4SEgyTEV4TFBqTDEtVzdyRDFJQjRQVnNNNUlhNFpuSzVrU21KUGllaDR6T0ZiaXYtWTdMRHplRHlMNUZwaDl3d0hWVVp5ZUxDYzd4MUd3dnZkcE5xUHVRX0stR29zbFFKSkpOcFAxcGNyYXo2VW1zQkJLQURtbHBIUzNPdnpaS3dqaUNsVDdBTDdmSWY1djVwdEItNXpjUXctY01ITHlB0gGyAUFVX3lxTE5BTVZhdU1NbGhUZThISDJMRXhMUGpMMS1XN3JEMUlCNFBWc001SWE0Wm5LNWtTbUpQaWVoNHpPRmJpdi1ZN0xEemVEeUw1RnBoOXd3SFZVWnllTENjN3gxR3d2dmRwTnFQdVFfSy1Hb3NsUUpKSk5wUDFwY3JhejZVbXNCQktBRG1scEhTM092elpLd2ppQ2xUN0FMN2ZJZjV2NXB0Qi01emNRdy1jTUhMeUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "desible-ai",
+      "name": "Desible.ai",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 3.81,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Prime Venture Partners"
+      ],
+      "fundedDate": "2026-10-07",
+      "useOfFunds": "Desible.ai develops agentic AI solutions and will deploy the capital to build out its core platform and hire engineering talent.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmU2b052dWVjV3RvX0pNVG93eFRuWHZfSEdhOVZ4cEpTUXlzR2JsR0tpSng2ZVlNTnNWUEM1OGR3S3dmOWtDcFpMa1Y2QzlXcVlibURhMTlva0FrLXQzcVZKa2dBLWZwZ3RJRTNIbEEwdTRVRk5aQUFDcWtSUXFsZ0ZsMnBiWVB6U0F0d1ptbFFyTTdwdE5ielZWemh4OFBCdUxwM2ZDTldZYndZM1pHV2R2d9IBswFBVV95cUxQVmU2b052dWVjV3RvX0pNVG93eFRuWHZfSEdhOVZ4cEpTUXlzR2JsR0tpSng2ZVlNTnNWUEM1OGR3S3dmOWtDcFpMa1Y2QzlXcVlibURhMTlva0FrLXQzcVZKa2dBLWZwZ3RJRTNIbEEwdTRVRk5aQUFDcWtSUXFsZ0ZsMnBiWVB6U0F0d1ptbFFyTTdwdE5ielZWemh4OFBCdUxwM2ZDTldZYndZM1pHV2R2dw?oc=5"
+        }
+      ]
+    }
+  ]
+}
