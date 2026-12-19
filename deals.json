@@ -1,12 +1,34 @@
 {
-  "updatedAt": "2026-12-18T05:27:34Z",
+  "updatedAt": "2026-12-19T03:09:58Z",
   "windowDays": 90,
-  "count": 33,
+  "count": 42,
   "deals": [
+    {
+      "id": "prozo",
+      "name": "Prozo",
+      "website": "prozo.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=prozo.com&sz=128",
+      "city": "Gurugram",
+      "stage": "Series C",
+      "amountUsdM": 36.0,
+      "sector": "Logistics",
+      "leadInvestors": [
+        "L Catterton"
+      ],
+      "fundedDate": "2026-12-18",
+      "useOfFunds": "Prozo provides supply chain and fulfilment solutions, using the funds to support expansion and strengthen integrated services.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+        }
+      ]
+    },
     {
       "id": "sugar-fit",
       "name": "Sugar.fit",
-      "logoUrl": "",
+      "website": "sugarfit.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=sugarfit.com&sz=128",
       "city": "Bengaluru",
       "stage": "Series B",
       "amountUsdM": 17.0,
@@ -15,17 +37,43 @@
         "Bertelsmann India Investments"
       ],
       "fundedDate": "2026-12-18",
-      "useOfFunds": "Sugar.fit builds a metabolic health platform and will use the funds to expand diabetes and obesity care solutions.",
+      "useOfFunds": "Sugar.fit deploys capital to strengthen technology and AI capabilities, expand clinical network, and scale geographical reach.",
       "sources": [
         {
           "name": "Inc42",
           "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+        }
+      ]
+    },
+    {
+      "id": "wealthq",
+      "name": "WealthQ",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.4,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Chiratae Ventures"
+      ],
+      "fundedDate": "2026-12-18",
+      "useOfFunds": "WealthQ operates an AI-powered wealthtech platform and will deploy the maiden seed funds for business scaling.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
         }
       ]
     },
     {
       "id": "drip-club",
       "name": "Drip Club",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -46,6 +94,7 @@
     {
       "id": "rio-innobev",
       "name": "Rio Innobev",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Pre-Series A",
@@ -66,6 +115,7 @@
     {
       "id": "jewelbox",
       "name": "Jewelbox",
+      "website": "",
       "logoUrl": "",
       "city": "Kolkata",
       "stage": "Series A",
@@ -90,6 +140,7 @@
     {
       "id": "plutas-ai",
       "name": "Plutas.ai",
+      "website": "",
       "logoUrl": "",
       "city": "Hyderabad",
       "stage": "Seed",
@@ -110,6 +161,7 @@
     {
       "id": "hylan-power-one",
       "name": "Hylan Power One",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Seed",
@@ -130,6 +182,7 @@
     {
       "id": "incore-semiconductors",
       "name": "InCore Semiconductors",
+      "website": "",
       "logoUrl": "",
       "city": "Chennai",
       "stage": "Series A",
@@ -151,6 +204,7 @@
     {
       "id": "green-aero",
       "name": "Green Aero",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Series A",
@@ -171,6 +225,7 @@
     {
       "id": "vyomic",
       "name": "VyomIC",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -190,12 +245,17 @@
         {
           "name": "Inc42",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRUVZVUExCbjFhaG9RZHdqR0JCOTJVVTZnbTJUelV2SEJXcG1hQkVLZTBzd1U1RUhKQWwzc3JXLV9UdFlzRDI0bUFuRFNIM1ZyZjV3SllxY0NiWHZ2dFQwa0ZqS0hpaGd4THFkOGhOTkNkcFdFVkpPTA?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0RNWjh1V0lBUEhGX2JuSmhJLTV2M3A0aTNaSUVRTDF0b1pXVWpGTjRlZk9lNHJvOTRoZGl2MGtPMXJKWjc4MTZPWjdYUDVncE9fZzU0eFY2OXZMYUc1bGpIQ3duZFZ0T1Mybm9NcXZ3aDE4Q3YycEc2YnJzUWxUaDZjUTZIdEVPZk1pbFJzZElqM2VFQ2pwZW41dGxSU00?oc=5"
         }
       ]
     },
     {
       "id": "aktoria-robotics",
       "name": "Aktoria Robotics",
+      "website": "",
       "logoUrl": "",
       "city": "Delhi NCR",
       "stage": "Seed",
@@ -210,12 +270,17 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczMxbjNZRGJld3RyeXd4emJSVDFrUklJTE9nSmdPVHJTdHpSVUNjQzZEYk5BckZadUZQYWNWa09xR3dmZ1pDZk5ScWZ0cE5ZMUlaVGVGLWduM0p3QnJMZ2JRRlBOU0h3eVBkVXNvVDVXV2dzSWlnWnBRWjVTZWxvNEtkbVVQTHFMOWhz?oc=5"
         }
       ]
     },
     {
       "id": "dynolt",
       "name": "Dynolt",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Pre-Series A",
@@ -234,12 +299,17 @@
         {
           "name": "Inc42",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjN0eFdEUldVb3gwaUtwM1ZFWFRjOGFodWVpcjhBU2pnVG1iQS16UzVacVIzOWpBTkU1emw5V0ppZXNMX01oMGM4Yk1UQ094bTFCY29WTDI1NEYwTEJpYTlBMU1yZk02Z2ZJMmlVS3ZuNlZZWXZsNHZHN1ItWVNKYWh6WW1zdUVLdTIxb1IxR1ltNjFGX2FpUQ?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEFzRjV4cHZ4bUZWRHdYZFg2TW9zTmdLc2ZlbzJ1MkRpd1BjNGdPZ3R4UFQ1aEVXaFpnaVlNUlF2UzdUOUJRMW9TeDJXUnYzcVRySjRNVVNyTENfSDVKUkEwb2lJa1NUbFUtOUZLV1NsTXpIbTRQTFlBTkFqc0J2NERmQzBsWlZOMDJhWFp6MlVjZGlI?oc=5"
         }
       ]
     },
     {
       "id": "kello",
       "name": "Kello",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Seed",
@@ -264,6 +334,7 @@
     {
       "id": "spacerelays",
       "name": "SpaceRelays",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -284,6 +355,7 @@
     {
       "id": "solara",
       "name": "SOLARA",
+      "website": "",
       "logoUrl": "",
       "city": "Hyderabad",
       "stage": "Seed",
@@ -304,6 +376,7 @@
     {
       "id": "astrm-intelligence-labs",
       "name": "ASTRM Intelligence Labs",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Seed",
@@ -322,12 +395,17 @@
         {
           "name": "Inc42",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0kyWlZTY09yRkxVQnFXWHRGQlpqdUdjbS02OXQ5aWR1UTRWcjZucjJhYTl3VXJWOVNsWEFUQ0dKMXdxYXBsanFmSldRemhCLWQ1VTRPeldBc09WZkhodXBDSm1zQWdzUlh2VjAwZURFRk9IVnRYZnJMb1owZnhnT3NSWnFtZkxYTm1DOU1MOXhEVlBZMUp0YjRoM2dYdw?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3dMZXNNbGNXZTJ5bktXeDVrcHRuQnlzMlYyWFcteXpWNFRaVFBsVHQ5VEJ1cEdSVW9VQWtVMlhteEV3cGJ4TzZwY05ZTFVWakdSOHhlT3hLU2ZsZUlveGU2blA2MTdvYmo2MjJ5d0xZOUU4SkFqakZ4aDFpT05BWXJhdS05LUhmUllaUS11S3pTV1J4ZGZMVlp2eGZMNHFr?oc=5"
         }
       ]
     },
     {
       "id": "kara",
       "name": "Kara",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -353,6 +431,7 @@
     {
       "id": "unmannd",
       "name": "Unmannd",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -373,6 +452,7 @@
     {
       "id": "creme-castle",
       "name": "Creme Castle",
+      "website": "",
       "logoUrl": "",
       "city": "Delhi NCR",
       "stage": "Series A",
@@ -401,6 +481,7 @@
     {
       "id": "humanizetech-ai",
       "name": "humanizetech.ai",
+      "website": "",
       "logoUrl": "",
       "city": "Delhi NCR",
       "stage": "Seed",
@@ -425,6 +506,7 @@
     {
       "id": "plush-miles",
       "name": "Plush Miles",
+      "website": "",
       "logoUrl": "",
       "city": "Delhi NCR",
       "stage": "Seed",
@@ -445,6 +527,7 @@
     {
       "id": "eloelo-group",
       "name": "EloElo Group",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Series C",
@@ -466,6 +549,7 @@
     {
       "id": "freefly",
       "name": "FreeFly",
+      "website": "",
       "logoUrl": "",
       "city": "Bengaluru",
       "stage": "Seed",
@@ -487,7 +571,8 @@
     {
       "id": "tbx",
       "name": "TBX",
-      "logoUrl": "",
+      "website": "transbnk.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=transbnk.com&sz=128",
       "city": "India",
       "stage": "Series C",
       "amountUsdM": 30.0,
@@ -511,6 +596,7 @@
     {
       "id": "qpiai",
       "name": "QpiAI",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -531,7 +617,8 @@
     {
       "id": "zfunds",
       "name": "ZFunds",
-      "logoUrl": "",
+      "website": "zfunds.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zfunds.in&sz=128",
       "city": "India",
       "stage": "Series A",
       "amountUsdM": 5.95,
@@ -540,7 +627,7 @@
         "Elevation Capital"
       ],
       "fundedDate": "2026-12-11",
-      "useOfFunds": "ZFunds operates a wealth management platform and will use the proceeds to expand its AI capabilities and grow operations.",
+      "useOfFunds": "Wealthtech startup ZFunds raised Rs 50 Cr in a Series A round led by Elevation Capital to scale its wealth management platform.",
       "sources": [
         {
           "name": "Entrackr",
@@ -549,8 +636,136 @@
       ]
     },
     {
+      "id": "oolka",
+      "name": "Oolka",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 45.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Bessemer Venture Partners"
+      ],
+      "fundedDate": "2026-12-10",
+      "useOfFunds": "Oolka raised $45 Mn in a Series B round led by Bessemer to accelerate growth and expand market reach.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYURjSWtsa1NxYTVqeEc0TGpfa1h0Rk80dVE1LTFVbm52TndwUTRMWG5SUkM1ci13eFZjemxGVllZNldpUzlrMldMSEFMRkJXdjBQQTZfS1FPcWFKdTk3VzduYTBub1VrMWRPOHZGb0JhSjVRYUhmZzAyR2wxZTNZa0t3VmJwSHZtTWRleHN2X2nSAZABQVVfeXFMTmFEY0lrbGtTcWE1anhHNExqX2tYdEZPNHVRNS0xVW5udk53cFE0TFhuUlJDNXItd3hWY3psRlZZWTZXaVM5azJXTEhBTEZCV3YwUEE2X0tRT3FhSnU5N1c3bmEwbm9VazFkTzh2Rm9CYUo1UWFIZmcwMkdsMWUzWWtLd1ZicEh2bU1kZXhzdl9p?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "curium",
+      "name": "Curium",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 9.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "General Catalyst",
+        "Nexus Venture Partners"
+      ],
+      "fundedDate": "2026-12-10",
+      "useOfFunds": "Curium raised $9 Mn in a seed round led by General Catalyst and Nexus Venture Partners to build its core product and expand operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlNSDNYWU5sQnVBRXRubTc1ZzlLdzFTblZjSENzb3lNZ3VmXy1mWmVzdXhwdERxN3FabmpKSlF1a0YtVWppdHp5VTZ3M2cwamc3THNiZURwdWJNOVVwbmx5OGRGUTA3TVFEM0pwOU1LSlJUaGdaNFNJUnFzbi1IMU5Zelk0LUlYX3B2cFVldzRoY0hXaV9iTkN6WTc4eUQxZjlfb2FtNXVUaVNWeW5JVEtxYTZZVFFXYnh30gG7AUFVX3lxTE11WU1IM1hZTmxCdUFFdG5tNzVnOUt3MVNuVmNIQ3NveU1ndWZfLWZaZXN1eHB0RHE3cVpuakpKUXVrRi1Vaml0enlVNnczZzBqZzdMc2JlRHB1Yk05VXBubHk4ZEZRMDdNUUQzSnA5TUtKUlRoZ1o0U0lScXNuLUgxTll6WTQtSVhfcHZwVWV3NGhjSFdpX2JOQ3pZNzh5RDFmOV9vYW01dVRpU1Z5bklUS3FhNllUUVdieHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "agentphone",
+      "name": "AgentPhone",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 4.5,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-10",
+      "useOfFunds": "AgentPhone raised $4.5 Mn in a seed round to scale its telephony and AI agent platform.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjMxamM2X3Q4Wlk2Rm11VWIyU3QxZVJxbms4cU80cVNDOEFfN3FrdzAyamVGSi1Hd0VtVlY5WGRGb3BaWHhkTnRWdjRKZTY3ZF94WXQyWDJyQ3h4cFhJNGhqd1RmVDhFLTR1dzlpaXJhblBqODRzVTVmMTg1aDZUOUVn0gGCAUFVX3lxTE5CMzFqYzZfdDhaWTZGbXVVYjJTdDFlUnFuazhxTzRxU0M4QV83cWt3MDJqZUZKLUd3RW1WVjlYZEZvcFpYeGROdFZ2NEplNjdkX3hZdDJYMnJDeHhwWEk0aGp3VGZUOEUtNHV3OWlpcmFuUGo4NHNVNWYxODVoNlQ5RWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "arkle-energy",
+      "name": "ARKLE Energy",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.38,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Gruhas"
+      ],
+      "fundedDate": "2026-12-08",
+      "useOfFunds": "ARKLE Energy raised Rs 20 Cr in a seed round led by Gruhas to scale its clean energy initiatives.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVdIBmwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "farmart",
+      "name": "FarMart",
+      "website": "farmart.co",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=farmart.co&sz=128",
+      "city": "India",
+      "stage": "Series C",
+      "amountUsdM": 35.0,
+      "sector": "AgriTech",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-03",
+      "useOfFunds": "Agrifood services platform FarMart raised $35 Mn in Series C funding to expand its digital supply chain network.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "isomorph",
+      "name": "Isomorph",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 3.5,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "RTP Global"
+      ],
+      "fundedDate": "2026-12-03",
+      "useOfFunds": "Enterprise technology startup Isomorph raised $3.5 Mn in a seed round led by RTP Global to develop its enterprise solutions.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEhNNDZ6V3JqY2gxR3cyNW5uLWh4c1A5OEI5bHd2MWRYRWFLU2s3bjBWVHRLQVB6THczZTN0WUQ0ZW9xZmdaQU9TcGYzQVRvOVNFaTlPcDN3VzE4aFVoTVl6SUI3MElBQUxBMzMwOTdWZ3hwYjJkSFY4RnM3XzY5c3Y1MDEyYjktYUNSODFiaFVBWk5nV2tpMnV0a3lGYzE1RFowSjNxU3FrS05GT1pjcUtxQ0jSAbQBQVVfeXFMUHhITTQ2eldyamNoMUd3MjVubi1oeHNQOThCOWx3djFkWEVhS1NrN24wVlR0S0FQekx3M2UzdFlENGVvcWZnWkFPU3BmM0FUbzlTRWk5T3Azd1cxOGhVaE1ZeklCNzBJQUFMQTMzMDk3Vmd4cGIyZEhWOEZzN182OXN2NTAxMmI5LWFDUjgxYmhVQVpOZ1draTJ1dGt5RmMxNURaMEozcVNxa0tORk9aY3FLcUNI?oc=5"
+        }
+      ]
+    },
+    {
       "id": "anubal-fusion",
       "name": "Anubal Fusion",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -570,8 +785,30 @@
       ]
     },
     {
+      "id": "baaz",
+      "name": "Baaz",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 5.0,
+      "sector": "Logistics",
+      "leadInvestors": [
+        "Big Capital"
+      ],
+      "fundedDate": "2026-12-02",
+      "useOfFunds": "Mobility infrastructure startup Baaz raised $5 Mn in a Series B round led by Big Capital to expand its infrastructure.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhtdlFVZmozOVRMZTJIUExJSFhOeEEyT0JzR1FVa0ZjeE04YnctR184S1RKU2hPb2x0R1RUb25COGZrY3JGVEJPMFRZSWJSR0VwUmdIUU1UN0RLbjlHNTdjMzhSUEFYWHBrS1BWeDRKNnNPazN6QnBxdUFLNEYzTy10cnYyR29HOFVpUThRbmp4X0JVWFpsNnlRRkpma1RrTUJlYzU5YlhkM1FfZXfSAa4BQVVfeXFMTXc4bXZRVWZqMzlUTGUySFBMSUhYTnhBMk9Cc0dRVWtGY3hNOGJ3LUdfOEtUSlNoT29sdEdUVG9uQjhma2NyRlRCTzBUWUliUkdFcFJnSFFNVDdES245RzU3YzM4UlBBWFhwa0tQVng0SjZzT2szekJwcXVBSzRGM08tdHJ2MkdvRzhVaVE4UW5qeF9CVVhabDZ5UUZKZmtUa01CZWM1OWJYZDNRX2V3?oc=5"
+        }
+      ]
+    },
+    {
       "id": "vedanova",
       "name": "VedaNova",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -592,6 +829,7 @@
     {
       "id": "soket-ai",
       "name": "Soket AI",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
@@ -612,6 +850,7 @@
     {
       "id": "neuralgarage",
       "name": "NeuralGarage",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Series A",
@@ -632,6 +871,7 @@
     {
       "id": "astrobase",
       "name": "Astrobase",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Series A",
@@ -652,6 +892,7 @@
     {
       "id": "ripik-ai",
       "name": "Ripik.ai",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Series B",
@@ -672,6 +913,7 @@
     {
       "id": "origin",
       "name": "Origin",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Series A",
@@ -693,6 +935,7 @@
     {
       "id": "desible-ai",
       "name": "Desible.ai",
+      "website": "",
       "logoUrl": "",
       "city": "India",
       "stage": "Seed",
