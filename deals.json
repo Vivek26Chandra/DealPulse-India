@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T03:09:58Z",
+  "updatedAt": "2026-12-20T03:08:09Z",
   "windowDays": 90,
-  "count": 42,
+  "count": 45,
   "deals": [
     {
       "id": "prozo",
@@ -16,11 +16,15 @@
         "L Catterton"
       ],
       "fundedDate": "2026-12-18",
-      "useOfFunds": "Prozo provides supply chain and fulfilment solutions, using the funds to support expansion and strengthen integrated services.",
+      "useOfFunds": "Prozo provides supply chain and fulfillment solutions, and will use the fresh capital to support its expansion and strengthen its integrated fulfilment solutions.",
       "sources": [
         {
           "name": "Inc42",
           "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
         }
       ]
     },
@@ -46,6 +50,10 @@
         {
           "name": "YourStory",
           "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433"
         }
       ]
     },
@@ -274,6 +282,10 @@
         {
           "name": "Inc42",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczMxbjNZRGJld3RyeXd4emJSVDFrUklJTE9nSmdPVHJTdHpSVUNjQzZEYk5BckZadUZQYWNWa09xR3dmZ1pDZk5ScWZ0cE5ZMUlaVGVGLWduM0p3QnJMZ2JRRlBOU0h3eVBkVXNvVDVXV2dzSWlnWnBRWjVTZWxvNEtkbVVQTHFMOWhz?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUENSaXlJVFBUZHlMdWtaMVpvMWtFV2dzQ0wwQktveEtydUtqaHYtUmt2ZU9KQzFUNXBMSEV5YWtsbTZ1YzY5T2Q4a0JBR3VSQ01qU2NtZEZhbGNVTF9MS2tGZnBqaDNuNmpOb0Z2VEMxajFReFc0TGlVWndxRmZ4NlU5d0MwVU90VXc1WA?oc=5"
         }
       ]
     },
@@ -569,11 +581,32 @@
       ]
     },
     {
+      "id": "eloelo",
+      "name": "EloElo",
+      "website": "eloelo.app",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=eloelo.app&sz=128",
+      "city": "India",
+      "stage": "Series C",
+      "amountUsdM": 0.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-14",
+      "useOfFunds": "Social gaming and live streaming platform EloElo raised its Series C funding round to expand operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDlTUjVUOWNVRFVjQjZjbTRfR2pxV3RVU0RIWWtzbFI0Sy1JX25uemN2empXd3QtSUNXVlNBTWlSZE1RZ3NsRml1WkdXVHNTLXdTMEs3eUp6ZTFJLWtjc1ZpbFp1U3V2MGRSRHRrRzN2R3AtQmtSMnNtTVFYellIYkZ5MGdrWTBmVEZMRkZLN2I5VnhoYTNoSkVra1dTc2huNEt6cnU0aU13dHAxdVVxZ1hJWC1nSW1QVTNzMVQyMUVMMEtL0gHEAUFVX3lxTE9kOVNSNVQ5Y1VEVWNCNmNtNF9HanFXdFVTREhZa3NsUjRLLUlfbm56Y3Z6ald3dC1JQ1dWU0FNaVJkTVFnc2xGaXVaR1dUc1Mtd1MwSzd5SnplMUkta2NzVmlsWnVTdXYwZFJEdGtHM3ZHcC1Ca1Iyc21NUVh6WUhiRnkwZ2tZMGZURkxGRks3YjlWeGhhM2hKRWtrV1NzaG40S3pydTRpTXd0cDF1VXFnWElYLWdJbVBVM3MxVDIxRUwwS0s?oc=5"
+        }
+      ]
+    },
+    {
       "id": "tbx",
       "name": "TBX",
       "website": "transbnk.com",
       "logoUrl": "https://www.google.com/s2/favicons?domain=transbnk.com&sz=128",
-      "city": "India",
+      "city": "Mumbai",
       "stage": "Series C",
       "amountUsdM": 30.0,
       "sector": "FinTech",
@@ -696,6 +729,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjMxamM2X3Q4Wlk2Rm11VWIyU3QxZVJxbms4cU80cVNDOEFfN3FrdzAyamVGSi1Hd0VtVlY5WGRGb3BaWHhkTnRWdjRKZTY3ZF94WXQyWDJyQ3h4cFhJNGhqd1RmVDhFLTR1dzlpaXJhblBqODRzVTVmMTg1aDZUOUVn0gGCAUFVX3lxTE5CMzFqYzZfdDhaWTZGbXVVYjJTdDFlUnFuazhxTzRxU0M4QV83cWt3MDJqZUZKLUd3RW1WVjlYZEZvcFpYeGROdFZ2NEplNjdkX3hZdDJYMnJDeHhwWEk0aGp3VGZUOEUtNHV3OWlpcmFuUGo4NHNVNWYxODVoNlQ5RWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 7.14,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Vertex Ventures"
+      ],
+      "fundedDate": "2026-12-09",
+      "useOfFunds": "Kids' lifestyle brand Basil raised funding led by Vertex Ventures to scale its product portfolio and operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5"
         }
       ]
     },
@@ -865,6 +919,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaTNUWFQxMU03NnplQTNxb1p5enBmbWFzaVQ3anM5TTAtUEFhOER4MDFxX21fLTlBRU9rVzZtRG9aRk1TcHJmNElzUXdOYWNJMnNyNU9BakxjWVRISFNfRk9IQUVlR1Bibnp0YkxqTHZvX0xwQlVWMVh2NVZ3Y3RDM2pvZWdOc0Jpb1dkMmI2YmVlV2J6LVo0WS1R0gGaAUFVX3lxTE1pM1RYVDExTTc2emVBM3FvWnl6cGZtYXNpVDdqczlNMC1QQWE4RHgwMXFfbV8tOUFFT2tXNm1Eb1pGTVNwcmY0SXNRd05hY0kyc3I1T0FqTGNZVEhIU19GT0hBRWVHUGJuenRiTGpMdm9fTHBCVVYxWHY1VndjdEMzam9lZ05zQmlvV2QyYjZiZWVXYnotWjRZLVE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "away-ai",
+      "name": "Away AI",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 1.1,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "IndiaQuotient"
+      ],
+      "fundedDate": "2026-12-01",
+      "useOfFunds": "Away AI raised a seed round led by IndiaQuotient to develop its AI-powered solutions.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2NHZGktcTZtSGFHN3NzVXhFN20yMHpXY1AxWlRBSEVnS3BJZFQxLThLNm1kVVI0cjVvM2lvWkRMSk0wMi14TlNJTTJXNmJDSWlsdDJaQWx6SGhwMWx1cldPa1h3MS1FSGFpbWNTYlcwRnFyV19IYTBoczlOTGlPWTZ2eHhyb3NmZExrWEMzZEFvZ2l4X3fSAZYBQVVfeXFMT0tjR2RpLXE2bUhhRzdzc1V4RTdtMjB6V2NQMVpUQUhFZ0twSWRUMS04SzZtZFVSNHI1bzNpb1pETEpNMDIteE5TSU0yVzZiQ0lpbHQyWkFsekhocDFsdXJXT2tYdzEtRUhhaW1jU2JXMEZxcldfSGEwaHM5TkxpT1k2dnh4cm9zZmRMa1hDM2RBb2dpeF93?oc=5"
         }
       ]
     },
