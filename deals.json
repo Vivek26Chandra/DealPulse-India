@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-20T03:08:09Z",
+  "updatedAt": "2026-12-21T03:18:46Z",
   "windowDays": 90,
-  "count": 45,
+  "count": 50,
   "deals": [
+    {
+      "id": "savitar",
+      "name": "Savitar",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 45.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-19",
+      "useOfFunds": "Savitar provides an energy and utilities AI platform and will use the funds to expand in the US and Middle East while strengthening its Indian engineering and data teams.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+        }
+      ]
+    },
     {
       "id": "prozo",
       "name": "Prozo",
@@ -38,7 +59,8 @@
       "amountUsdM": 17.0,
       "sector": "HealthTech",
       "leadInvestors": [
-        "Bertelsmann India Investments"
+        "Bertelsmann India Investments",
+        "Bertelsmann"
       ],
       "fundedDate": "2026-12-18",
       "useOfFunds": "Sugar.fit deploys capital to strengthen technology and AI capabilities, expand clinical network, and scale geographical reach.",
@@ -91,7 +113,7 @@
         "Undisclosed"
       ],
       "fundedDate": "2026-12-17",
-      "useOfFunds": "Men's fashion startup Drip Club raised $9 Mn in a seed funding round to fuel its growth and scale operations.",
+      "useOfFunds": "Drip Club is a men's fashion startup that raised $9 million in funding to scale operations and brand presence.",
       "sources": [
         {
           "name": "Inc42",
@@ -257,6 +279,28 @@
         {
           "name": "YourStory",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0RNWjh1V0lBUEhGX2JuSmhJLTV2M3A0aTNaSUVRTDF0b1pXVWpGTjRlZk9lNHJvOTRoZGl2MGtPMXJKWjc4MTZPWjdYUDVncE9fZzU0eFY2OXZMYUc1bGpIQ3duZFZ0T1Mybm9NcXZ3aDE4Q3YycEc2YnJzUWxUaDZjUTZIdEVPZk1pbFJzZElqM2VFQ2pwZW41dGxSU00?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "genworks-health",
+      "name": "GenWorks Health",
+      "website": "genworkshealth.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=genworkshealth.com&sz=128",
+      "city": "Bengaluru",
+      "stage": "Series B",
+      "amountUsdM": 7.74,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Somerset Indus Capital Partners",
+        "Evolvence Equity Partners"
+      ],
+      "fundedDate": "2026-12-16",
+      "useOfFunds": "GenWorks Health operates a healthcare technology platform and will use the capital to strengthen working capital and improve product availability.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
         }
       ]
     },
@@ -441,6 +485,31 @@
       ]
     },
     {
+      "id": "probus",
+      "name": "Probus",
+      "website": "probusinsurance.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=probusinsurance.com&sz=128",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 7.74,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Pentara Capital"
+      ],
+      "fundedDate": "2026-12-15",
+      "useOfFunds": "Probus is an InsurTech platform utilizing the fresh capital to drive its technology-led market expansion.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/insurtech-startup-probus-raises-rs-65-cr-from-pentara-capital-12910875"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFJzZV9UMU43OEVDeFhKN3o2OXdFNzk1V202XzdXVUFnOUpJUEpVTDRZVjI2eE1rM1dJbGxhc2dRbEhCb3FPTW5zTnJCWXE1RXZKN0lkVHdRZkdtUGNWY01sWUIzNzZCbXVBbW9mQkliOXlUc29FM2FDUHAtLUxQUnUzb0tMSkJyN3RmWHM1MXJzUWxOdlpr?oc=5"
+        }
+      ]
+    },
+    {
       "id": "unmannd",
       "name": "Unmannd",
       "website": "",
@@ -559,6 +628,27 @@
       ]
     },
     {
+      "id": "constl",
+      "name": "Constl",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 60.0,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-14",
+      "useOfFunds": "Constl provides fibre connectivity solutions and will use the funds to scale infrastructure for AI and data centres.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDE0QjJUT2VyNjJoSUFjckhGSlBuOGpMeWtnZFVEeDJRd1p2eEF5bHZ3SnBNVUR4Ykkyb0ZvZXVtM2VYRmJFV2tjQ3ZVNVVvd3NXd0Y4M0xyX1dOUUNVZ0ZRbDZoRWNCYnhtYmo5QjhodU1BTERsZmJGS1haSnZsODk0dktqVHlHWHFVREEtYndmX0xGUkE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "freefly",
       "name": "FreeFly",
       "website": "",
@@ -660,7 +750,7 @@
         "Elevation Capital"
       ],
       "fundedDate": "2026-12-11",
-      "useOfFunds": "Wealthtech startup ZFunds raised Rs 50 Cr in a Series A round led by Elevation Capital to scale its wealth management platform.",
+      "useOfFunds": "ZFunds is a wealthtech startup that plans to use the Series A funding to scale its operations and enhance its platform capabilities.",
       "sources": [
         {
           "name": "Entrackr",
@@ -729,6 +819,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjMxamM2X3Q4Wlk2Rm11VWIyU3QxZVJxbms4cU80cVNDOEFfN3FrdzAyamVGSi1Hd0VtVlY5WGRGb3BaWHhkTnRWdjRKZTY3ZF94WXQyWDJyQ3h4cFhJNGhqd1RmVDhFLTR1dzlpaXJhblBqODRzVTVmMTg1aDZUOUVn0gGCAUFVX3lxTE5CMzFqYzZfdDhaWTZGbXVVYjJTdDFlUnFuazhxTzRxU0M4QV83cWt3MDJqZUZKLUd3RW1WVjlYZEZvcFpYeGROdFZ2NEplNjdkX3hZdDJYMnJDeHhwWEk0aGp3VGZUOEUtNHV3OWlpcmFuUGo4NHNVNWYxODVoNlQ5RWc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "freshleaf-tea",
+      "name": "Freshleaf Tea",
+      "website": "freshleaf.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=freshleaf.in&sz=128",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Mount Judi India Micro Fund"
+      ],
+      "fundedDate": "2026-12-10",
+      "useOfFunds": "Freshleaf Tea produces specialty teas and plans to use the seed funding to expand its distribution and product line.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0FBVjJuQ01JaVE4eEdYUTNRei1TMGF1QlJ6ckdyejhZWGxvQnJLS0JtcXh0R0t4d0tSNDB6VWJzWl85SmVBRllfVWZKbnpPZ25zS1lIa1dIT0xPdy1YdDhWcVJOOEo0S2pnbjFCLTdwN1pmUENYaHJOd1VJcnRNRUZVSW5NbEM3MkhGNjJhc1Rua0kyMS10TUJsSEJLTkNOQURrS29neGtySGvSAasBQVVfeXFMTzNBQVYybkNNSWlROHhHWFEzUXotUzBhdUJSenJHcno4WVhsb0JyS0tCbXF4dEdLeHdLUjQwelVic1pfOUplQUZZX1VmSm56T2duc0tZSGtXSE9MT3ctWHQ4VnFSTjhKNEtqZ24xQi03cDdaZlBDWGhyTndVSXJ0TUVGVUluTWxDNzJIRjYyYXNUbmtJMjEtdE1CbEhCS05DTkFEa0tvZ3hrckhr?oc=5"
         }
       ]
     },
