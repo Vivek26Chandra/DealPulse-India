@@ -1,8 +1,119 @@
 {
-  "updatedAt": "2026-12-21T03:18:46Z",
+  "updatedAt": "2026-12-22T03:18:06Z",
   "windowDays": 90,
-  "count": 50,
+  "count": 58,
   "deals": [
+    {
+      "id": "zoomedo",
+      "name": "Zoomedo",
+      "website": "zoomedo.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zoomedo.com&sz=128",
+      "city": "Jaipur",
+      "stage": "Seed",
+      "amountUsdM": 0.35,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Nirmal Gehlot",
+        "Tarun Gehlot"
+      ],
+      "fundedDate": "2026-12-22",
+      "useOfFunds": "Zoomedo is a healthcare startup building an AI-powered patient care assistant, and will use the funds to expand presence in Jaipur and strengthen surgeon networks.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
+        }
+      ]
+    },
+    {
+      "id": "yu-foods",
+      "name": "Yu Foods",
+      "website": "yufoods.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=yufoods.com&sz=128",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 7.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Capitar Ventures"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "Yu Foods is a D2C instant food brand that raised fresh capital to scale operations and accelerate market reach.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+        }
+      ]
+    },
+    {
+      "id": "lymph-labs",
+      "name": "Lymph Labs",
+      "website": "lymphlabs.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=lymphlabs.com&sz=128",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 4.52,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "upGrad"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "Lymph Labs is building an AI platform for doctors and will use the funds to strengthen engineering and clinical teams, computing infrastructure, and AI models.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/upgrad-invests-rs-38-cr-in-ai-healthcare-startup-lymph-labs-12932265"
+        }
+      ]
+    },
+    {
+      "id": "kharesiya-brands",
+      "name": "Kharesiya Brands",
+      "website": "kharesiyabrands.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=kharesiyabrands.com&sz=128",
+      "city": "Delhi NCR",
+      "stage": "Seed",
+      "amountUsdM": 2.38,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "FAAD",
+        "Nandan Capital"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "Kharesiya Brands operates multiple consumer brands across baby care, sleep and comfort, and will use the maiden institutional funds to fund its next phase of expansion.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
+        }
+      ]
+    },
+    {
+      "id": "nootie",
+      "name": "Nootie",
+      "website": "nootie.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=nootie.in&sz=128",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 1.35,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Kairon Capital"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "Nootie is a homegrown pet care brand that will use the proceeds to accelerate expansion and scale its retail chain.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+        }
+      ]
+    },
     {
       "id": "savitar",
       "name": "Savitar",
@@ -1093,6 +1204,69 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "inprime-finserv",
+      "name": "InPrime Finserv",
+      "website": "inprime.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=inprime.in&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 12.02,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "FMO"
+      ],
+      "fundedDate": "2026-11-19",
+      "useOfFunds": "InPrime Finserv provides credit to underbanked segments and raised Series B funding to expand lending operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM25mMWxKMzNHMHNBNUxoWXVHOTZEOGtvbHpyN2dSMGx0Ymt1YW1pV1B0OUZTVlVxTmM3LWt5aVk4bE5wWTZnb1Q4elFyZGNEcFZZMjFnTXRHdVJoZllCbWNjZ3dZc2drZDBCS2M5QnBmUVlRWHpLUkdUQmY2UG5uRnpIaGtmVU84c1RJS1RwRjFrUENJMlVqZTY0TTZhbGRwb0HSAaIBQVVfeXFMTjNuZjFsSjMzRzBzQTVMaFl1Rzk2RDhrb2x6cjdnUjBsdGJrdWFtaVdQdDlGU1ZVcU5jNy1reWlZOGxOcFk2Z29UOHpRcmRjRHBWWTIxZ010R3VSaGZZQm1jY2d3WXNna2QwQktjOUJwZlFZUVh6S1JHVEJmNlBubkZ6SGhrZlVPOHNUSUtUcEYxa1BDSTJVamU2NE02YWxkcG9B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "troovy",
+      "name": "Troovy",
+      "website": "troovy.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=troovy.com&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 11.9,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Fireside Ventures"
+      ],
+      "fundedDate": "2026-10-27",
+      "useOfFunds": "Troovy is a healthy snack brand that raised Series B funding to scale manufacturing and distribution channels.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWlHU0ZQaGhxc3VFb3ZuRXhZd0l4WV8zcE00ZVJlSkdGSzFjTm1qTFBaakEyVXl5blhrSmRwbVNkQkliTjhfdVJjOGdtNmtCSllZM281MExCcVJ6QlFsQ0ZXZjAtd0pvZmt2MkRaZ01ZbUJkdTdLZGJFOHdIOXpqRlE2NFVkenBUem1md21KYmsybjlfR2dSSm56YWplakIyTUppaW40Tl_SAagBQVVfeXFMTzVpR1NGUGhocXN1RW92bkV4WXdJeFlfM3BNNGVSZUpHRksxY05takxQWmpBMlV5eW5Ya0pkcG1TZEJJYk44X3VSYzhnbTZrQkpZWTNvNTBMQnFSekJRbENGV2YwLXdKb2ZrdjJEWmdNWW1CZHU3S2RiRTh3SDl6akZRNjRVZHpwVHptZndtSmJrMm45X0dnUkpuemFqZWpCMk1KaWluNE5f?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "maasi",
+      "name": "Maasi",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.71,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-10-27",
+      "useOfFunds": "Maasi is a child-care startup that raised pre-seed funding to build out its services and product offerings.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXZUaGFXWVh5MVFfU3kwc280NGEyeE41VHFjYTZuQ0twbkRvb3VBbmhyVGo0SE5rdVN3V1p0YWVqZHRXT3ZpQ2V1U1luVGN6NlNVQVpLbFluZUc0SmlkSFhLUzJYdHk4WFBFMXJ3QnRYaDQ0SEFJeGFBT0ZrbE95MHJlOEwwcFhqNWt6MUVyNWZHQnFoRTRXbnZiZVbSAZwBQVVfeXFMTTV2VGhhV1lYeTFRX1N5MHNvNDRhMnhONVRxY2E2bkNLcG5Eb291QW5oclRqNEhOa3VTd1dadGFlamR0V092aUNldVNZblRjejZTVUFaS2xZbmVHNEppZEhYS1MyWHR5OFhQRTFyd0J0WGg0NEhBSXhhQU9Ga2xPeTByZThMMHBYajVrejFFcjVmR0JxaEU0V252YmVW?oc=5"
         }
       ]
     },
