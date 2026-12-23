@@ -1,8 +1,91 @@
 {
-  "updatedAt": "2026-12-22T03:18:06Z",
+  "updatedAt": "2026-12-23T03:15:30Z",
   "windowDays": 90,
-  "count": 58,
+  "count": 64,
   "deals": [
+    {
+      "id": "hocco",
+      "name": "HOCCO",
+      "website": "hocco.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=hocco.in&sz=128",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 49.5,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Sofina"
+      ],
+      "fundedDate": "2026-12-23",
+      "useOfFunds": "HOCCO will use the capital to expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+        }
+      ]
+    },
+    {
+      "id": "traya",
+      "name": "Traya",
+      "website": "traya.health",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=traya.health&sz=128",
+      "city": "India",
+      "stage": "Series C",
+      "amountUsdM": 59.52,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Verlinvest"
+      ],
+      "fundedDate": "2026-12-22",
+      "useOfFunds": "Fresh capital will be used to expand Traya's offline centre network across India, set up a dedicated R&D facility and enter international markets.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+        }
+      ]
+    },
+    {
+      "id": "metafin",
+      "name": "Metafin",
+      "website": "metafin.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=metafin.in&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 16.2,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Lightrock"
+      ],
+      "fundedDate": "2026-12-22",
+      "useOfFunds": "The company will use the money to deepen its presence in existing states, expand into new regions, and strengthen its team, technology, credit and services.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447"
+        }
+      ]
+    },
     {
       "id": "zoomedo",
       "name": "Zoomedo",
@@ -90,6 +173,10 @@
         {
           "name": "Inc42",
           "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
         }
       ]
     },
@@ -111,6 +198,27 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+        }
+      ]
+    },
+    {
+      "id": "nuplay-ai",
+      "name": "NuPlay AI",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 0.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "IndiGo Ventures"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "NuPlay AI will use this funding extension to expand AI-led solutions for hiring, onboarding and workforce engagement with IndiGo.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/indigo-ventures-invests-in-mukesh-bansal-nuplay-ai-12932267"
         }
       ]
     },
@@ -760,6 +868,28 @@
       ]
     },
     {
+      "id": "nabhdrishti-aerospace",
+      "name": "Nabhdrishti Aerospace",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 9.17,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "35North",
+        "Ronnie Screwvala"
+      ],
+      "fundedDate": "2026-12-14",
+      "useOfFunds": "Nabhdrishti Aerospace develops aerospace and defense technology solutions, using the funds for R&D and scaling.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWkxNUNVS3pzdmNVd2FlVlByT2V2d1hBUS0tNVQyeEVLTXl2Wl91SEtpT2oyc1BEOS1LM2JoSDBVMVc3VmF5UlE5QXVmNE9aMnZxckJCWG95cG8zVGFHWVdWMTZNOWVrdDFfZndXT3ljRWYxTGpoRG12NFZINC16TkxLWE5YMTBRREZLTnlhbFpEMms5WFA1dktaWFdUaDJMM2drLTJYNVUtVms4aXQyazFXY9IBswFBVV95cUxNdWkxNUNVS3pzdmNVd2FlVlByT2V2d1hBUS0tNVQyeEVLTXl2Wl91SEtpT2oyc1BEOS1LM2JoSDBVMVc3VmF5UlE5QXVmNE9aMnZxckJCWG95cG8zVGFHWVdWMTZNOWVrdDFfZndXT3ljRWYxTGpoRG12NFZINC16TkxLWE5YMTBRREZLTnlhbFpEMms5WFA1dktaWFdUaDJMM2drLTJYNVUtVms4aXQyazFXYw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "freefly",
       "name": "FreeFly",
       "website": "",
@@ -830,14 +960,15 @@
     {
       "id": "qpiai",
       "name": "QpiAI",
-      "website": "",
-      "logoUrl": "",
-      "city": "India",
+      "website": "qpiai.tech",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=qpiai.tech&sz=128",
+      "city": "Bengaluru",
       "stage": "Seed",
       "amountUsdM": 5.95,
       "sector": "DeepTech",
       "leadInvestors": [
-        "Pennives Venture"
+        "Pennives Venture",
+        "Pennives"
       ],
       "fundedDate": "2026-12-11",
       "useOfFunds": "QpiAI builds quantum computing and artificial intelligence solutions and will use the funds for product development and operations.",
@@ -853,7 +984,7 @@
       "name": "ZFunds",
       "website": "zfunds.in",
       "logoUrl": "https://www.google.com/s2/favicons?domain=zfunds.in&sz=128",
-      "city": "India",
+      "city": "Gurugram",
       "stage": "Series A",
       "amountUsdM": 5.95,
       "sector": "FinTech",
@@ -1225,6 +1356,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM25mMWxKMzNHMHNBNUxoWXVHOTZEOGtvbHpyN2dSMGx0Ymt1YW1pV1B0OUZTVlVxTmM3LWt5aVk4bE5wWTZnb1Q4elFyZGNEcFZZMjFnTXRHdVJoZllCbWNjZ3dZc2drZDBCS2M5QnBmUVlRWHpLUkdUQmY2UG5uRnpIaGtmVU84c1RJS1RwRjFrUENJMlVqZTY0TTZhbGRwb0HSAaIBQVVfeXFMTjNuZjFsSjMzRzBzQTVMaFl1Rzk2RDhrb2x6cjdnUjBsdGJrdWFtaVdQdDlGU1ZVcU5jNy1reWlZOGxOcFk2Z29UOHpRcmRjRHBWWTIxZ010R3VSaGZZQm1jY2d3WXNna2QwQktjOUJwZlFZUVh6S1JHVEJmNlBubkZ6SGhrZlVPOHNUSUtUcEYxa1BDSTJVamU2NE02YWxkcG9B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "armatrix",
+      "name": "Armatrix",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 7.98,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-11-03",
+      "useOfFunds": "Armatrix raised a seed funding round to accelerate product development and market expansion.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjc3cENjZGtYQ2ZZOEhEenk0U0VyZkZCcFpJckhQR2dFRFFuZWo1WXdIdUY1VHUyeTcwZll5WGktcmg5R0N5WFFNZkZwaWZQd1otdkpiT3VaVVUtUW0tcElVREVmVm1RZWp3aTZnUHFnYU92OWtyVERLakxrQ0NEbnVFdDJseDNMREJnZ3BkdDRWaVBjY0VzeFhJLWY1RWdJWTZ1V2Z5VDB0M1F6UkczTktWVdIBswFBVV95cUxPTjc3cENjZGtYQ2ZZOEhEenk0U0VyZkZCcFpJckhQR2dFRFFuZWo1WXdIdUY1VHUyeTcwZll5WGktcmg5R0N5WFFNZkZwaWZQd1otdkpiT3VaVVUtUW0tcElVREVmVm1RZWp3aTZnUHFnYU92OWtyVERLakxrQ0NEbnVFdDJseDNMREJnZ3BkdDRWaVBjY0VzeFhJLWY1RWdJWTZ1V2Z5VDB0M1F6UkczTktWVQ?oc=5"
         }
       ]
     },
