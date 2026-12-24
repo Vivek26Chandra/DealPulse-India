@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T03:15:30Z",
+  "updatedAt": "2026-12-24T03:19:26Z",
   "windowDays": 90,
-  "count": 64,
+  "count": 73,
   "deals": [
     {
       "id": "hocco",
       "name": "HOCCO",
       "website": "hocco.in",
       "logoUrl": "https://www.google.com/s2/favicons?domain=hocco.in&sz=128",
-      "city": "India",
+      "city": "Ahmedabad",
       "stage": "Seed",
       "amountUsdM": 49.5,
       "sector": "Consumer / D2C",
@@ -25,6 +25,61 @@
         {
           "name": "YourStory",
           "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683"
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "name": "Bounce",
+      "website": "bounceshare.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bounceshare.com&sz=128",
+      "city": "Bengaluru",
+      "stage": "Series B",
+      "amountUsdM": 27.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Sofina",
+        "Eicher Motors"
+      ],
+      "fundedDate": "2026-12-23",
+      "useOfFunds": "Electric two-wheeler maker Bounce raises funds to expand its delivery scooter fleet from 15,000 to 100,000 over the next 24 months.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
+        }
+      ]
+    },
+    {
+      "id": "zouk",
+      "name": "Zouk",
+      "website": "zouk.co.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zouk.co.in&sz=128",
+      "city": "Mumbai",
+      "stage": "Series C",
+      "amountUsdM": 8.93,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Tata Capital"
+      ],
+      "fundedDate": "2026-12-23",
+      "useOfFunds": "Lifestyle and fashion accessories brand Zouk raised Rs 75 crore in its Series C funding round to scale its business operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
         }
       ]
     },
@@ -33,7 +88,7 @@
       "name": "Traya",
       "website": "traya.health",
       "logoUrl": "https://www.google.com/s2/favicons?domain=traya.health&sz=128",
-      "city": "India",
+      "city": "Mumbai",
       "stage": "Series C",
       "amountUsdM": 59.52,
       "sector": "HealthTech",
@@ -54,6 +109,27 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072"
+        }
+      ]
+    },
+    {
+      "id": "bergner-india",
+      "name": "Bergner India",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 29.76,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "A91 Partners"
+      ],
+      "fundedDate": "2026-12-22",
+      "useOfFunds": "Bergner India raised Rs 250 Cr from A91 Partners to accelerate its growth and market expansion.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3lEaGRtQjhtQl9LZ0NkVzZCeTg5Mlg2Q3plSFU4RGNiNGtYaGVNRk5RbDZqejhhdnh4WjFJaG51U3BzaW9zejZhN1JKdDhJdmozWVVqODQyc2Q5S0l2U1h2aWs2UHpQalBuOEF0a21OOTJkamRaWXJwajJNTklrMHNCSFEtVnJh?oc=5"
         }
       ]
     },
@@ -113,7 +189,7 @@
       "name": "Yu Foods",
       "website": "yufoods.com",
       "logoUrl": "https://www.google.com/s2/favicons?domain=yufoods.com&sz=128",
-      "city": "India",
+      "city": "New Delhi",
       "stage": "Series A",
       "amountUsdM": 7.0,
       "sector": "Consumer / D2C",
@@ -177,6 +253,28 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+        }
+      ]
+    },
+    {
+      "id": "kharesiya",
+      "name": "Kharesiya",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.38,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "FAAD",
+        "Nandan Capital"
+      ],
+      "fundedDate": "2026-12-21",
+      "useOfFunds": "House of brands Kharesiya raised Rs 20 Cr to scale its house of brands portfolio and enhance market presence.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3RhYk1Vc2YtOXI4dTdwMnBvbV9JaGMwTVBfcVNpcHdYX0FXR2FGSjZTQUo5aTlOb2xfRWZnX2ZQdWpKTE5zZWIxOTNBWjc2amRteGozbnA4OEt3QTlsQlRFb0VrcUFaYlpTampyZGhjanlQX2l6M2E5UWl3QlpLRWJZX2pNLXEtdlFPdFZJTjlkTWNsa0NabmwxbTg?oc=5"
         }
       ]
     },
@@ -265,6 +363,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkZYOUsyZTJOZm9BNVFrdGVEYWFOUmNHYzRnUkJWd1ZTbGZMaHU2TS0xaFdKRDYxTFJXZFhUWWM2MXgzX3BoLWJsbjJoMXp3N0JpUDhPaHhQSk4wS2lTZnlvOThfWTQtMTZSd2xkR2ZRSUtfbkNwSnJqcWhQTkpUa3prN0xoNTNFMHA5eHBvcmdDalI1aEdSVA?oc=5"
         }
       ]
     },
@@ -364,8 +466,8 @@
     {
       "id": "jewelbox",
       "name": "Jewelbox",
-      "website": "",
-      "logoUrl": "",
+      "website": "thejewelbox.co",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=thejewelbox.co&sz=128",
       "city": "Kolkata",
       "stage": "Series A",
       "amountUsdM": 3.9,
@@ -1107,6 +1209,27 @@
       ]
     },
     {
+      "id": "earthen-energy",
+      "name": "EarthEn Energy",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 4.2,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Transition VC"
+      ],
+      "fundedDate": "2026-12-08",
+      "useOfFunds": "EarthEn Energy raised a seed round led by Transition VC to advance its energy storage technologies.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzExRTl1ak9JNnBIcjFONGdGRkxNX1VrQkR5TGxaRkdqZXF0Rm9ZUVNVSFdlVC1TMFo0dU1keVM1N19LOE5mRmdmcWE3LVcxUndQRmI5cVdaUjROZlQ5S054eklFRW03QXVqNzJLSGwyeDBHa1gzcHBHY3hRd1hDb25lWkJFVGpfeFB4TWU1ZGlOMkxNVG44Rmk4ZFNqamdlMDln0gGjAUFVX3lxTE5TMTFFOXVqT0k2cEhyMU40Z0ZGTE1fVWtCRHlMbFpGR2plcXRGb1lRU1VIV2VULVMwWjR1TWR5UzU3X0s4TmZGZ2ZxYTctVzFSd1BGYjlxV1pSNE5mVDlLTnh6SUVFbTdBdWo3MktIbDJ4MEdrWDNwcEdjeFF3WENvbmVaQkVUal94UHhNZTVkaU4yTE1UbjhGaThkU2pqZ2UwOWc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "arkle-energy",
       "name": "ARKLE Energy",
       "website": "",
@@ -1339,6 +1462,27 @@
       ]
     },
     {
+      "id": "osso",
+      "name": "OSSO",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.3,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-11-25",
+      "useOfFunds": "OSSO is an orthopaedic healthcare startup that raised an extended seed round to expand healthcare services.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUlEcHBaTjEzTi13ZFE5aEpXbFhXdHNXNnM5eC1aT0dKYVNRelBJTjRkaVlMZHRTanZjOGRKM1NhMjM4YW12cHpFNTlURXNHTzJfRTlPSjBsQUxzQ2ppWWdVc0ZRSmgyMWNuQzJWWlA2ekNHaHhSVXVpZTQ0VlMtU3BnTXg0cXd1S255d1NSd3RBYWt5bzdoNXJqS0s1VEEyQ1dLMUNPZmkzVDUyRWZRMTRRZ9IBswFBVV95cUxPQUlEcHBaTjEzTi13ZFE5aEpXbFhXdHNXNnM5eC1aT0dKYVNRelBJTjRkaVlMZHRTanZjOGRKM1NhMjM4YW12cHpFNTlURXNHTzJfRTlPSjBsQUxzQ2ppWWdVc0ZRSmgyMWNuQzJWWlA2ekNHaHhSVXVpZTQ0VlMtU3BnTXg0cXd1S255d1NSd3RBYWt5bzdoNXJqS0s1VEEyQ1dLMUNPZmkzVDUyRWZRMTRRZw?oc=5"
+        }
+      ]
+    },
+    {
       "id": "inprime-finserv",
       "name": "InPrime Finserv",
       "website": "inprime.in",
@@ -1356,6 +1500,29 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM25mMWxKMzNHMHNBNUxoWXVHOTZEOGtvbHpyN2dSMGx0Ymt1YW1pV1B0OUZTVlVxTmM3LWt5aVk4bE5wWTZnb1Q4elFyZGNEcFZZMjFnTXRHdVJoZllCbWNjZ3dZc2drZDBCS2M5QnBmUVlRWHpLUkdUQmY2UG5uRnpIaGtmVU84c1RJS1RwRjFrUENJMlVqZTY0TTZhbGRwb0HSAaIBQVVfeXFMTjNuZjFsSjMzRzBzQTVMaFl1Rzk2RDhrb2x6cjdnUjBsdGJrdWFtaVdQdDlGU1ZVcU5jNy1reWlZOGxOcFk2Z29UOHpRcmRjRHBWWTIxZ010R3VSaGZZQm1jY2d3WXNna2QwQktjOUJwZlFZUVh6S1JHVEJmNlBubkZ6SGhrZlVPOHNUSUtUcEYxa1BDSTJVamU2NE02YWxkcG9B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "henfruit",
+      "name": "Henfruit",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 15.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Lok Capital",
+        "DSG",
+        "RPSG Capital"
+      ],
+      "fundedDate": "2026-11-18",
+      "useOfFunds": "Henfruit is an egg brand that raised funding to scale its supply chain and distribution network.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMNIBpwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMA?oc=5"
         }
       ]
     },
@@ -1423,6 +1590,27 @@
       ]
     },
     {
+      "id": "biostack",
+      "name": "BioStack",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 9.5,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Peak XV"
+      ],
+      "fundedDate": "2026-10-26",
+      "useOfFunds": "BioStack is a healthcare startup that raised seed funding led by Peak XV to grow its operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXRPX1NTcVdPR0tFSHhFeUhDQU04dXIzQ3lvNHI5eXIwSGtWQ2dPQ0l6WU4xTjBBM2pKNmFDNTFXNUgxSWpvaUdvMDBvd3ZyREtGUFo2bHp4aEh5TDlZSHpfTV9McTlvcEFKeTdZdTlvSE1YWTNBQ0NhRzIwUGxCRkI5UmhIRnUtbDdtWW1yX1JhUEx0SVJlOER3RTFKczFqR3huYW53TnllS05HaXVz0gGvAUFVX3lxTE9tdE9fU1NxV09HS0VIeEV5SENBTTh1cjNDeW80cjl5cjBIa1ZDZ09DSXpZTjFOMEEzako2YUM1MVc1SDFJam9pR28wMG93dnJES0ZQWjZsenhoSHlMOVlIel9NX0xxOW9wQUp5N1l1OW9ITVhZM0FDQ2FHMjBQbEJGQjlSaEhGdS1sN21ZbXJfUmFQTHRJUmU4RHdFMUpzMWpHeG5hbndOeWVLTkdpdXM?oc=5"
+        }
+      ]
+    },
+    {
       "id": "origin",
       "name": "Origin",
       "website": "",
@@ -1441,6 +1629,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU1WYXVNTWxoVGU4SEgyTEV4TFBqTDEtVzdyRDFJQjRQVnNNNUlhNFpuSzVrU21KUGllaDR6T0ZiaXYtWTdMRHplRHlMNUZwaDl3d0hWVVp5ZUxDYzd4MUd3dnZkcE5xUHVRX0stR29zbFFKSkpOcFAxcGNyYXo2VW1zQkJLQURtbHBIUzNPdnpaS3dqaUNsVDdBTDdmSWY1djVwdEItNXpjUXctY01ITHlB0gGyAUFVX3lxTE5BTVZhdU1NbGhUZThISDJMRXhMUGpMMS1XN3JEMUlCNFBWc001SWE0Wm5LNWtTbUpQaWVoNHpPRmJpdi1ZN0xEemVEeUw1RnBoOXd3SFZVWnllTENjN3gxR3d2dmRwTnFQdVFfSy1Hb3NsUUpKSk5wUDFwY3JhejZVbXNCQktBRG1scEhTM092elpLd2ppQ2xUN0FMN2ZJZjV2NXB0Qi01emNRdy1jTUhMeUE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "the-stack",
+      "name": "The Stack",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.56,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-10-14",
+      "useOfFunds": "The Stack is a supplements brand that raised a seed round to scale product availability and marketing.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUGFidHNGNWxib0FtQ2RQbnlvb2xEclNHUzFPdm8zY0RGTzgwa2ZGX2pNdUtBZEZSUU5NX0hYbzdzMTVyVHhWWS1WMVdRUHZzSW5zY09iZnlPRkhnNmdpMFFIVm9lTWFxT25maEpPYlp1TTdIMm1fUG9tX2VIREI2SW82TVRjVTVyYkxHZUVsYUpSZjAwSFFvOVdvdzNrZ9IBngFBVV95cUxOUGFidHNGNWxib0FtQ2RQbnlvb2xEclNHUzFPdm8zY0RGTzgwa2ZGX2pNdUtBZEZSUU5NX0hYbzdzMTVyVHhWWS1WMVdRUHZzSW5zY09iZnlPRkhnNmdpMFFIVm9lTWFxT25maEpPYlp1TTdIMm1fUG9tX2VIREI2SW82TVRjVTVyYkxHZUVsYUpSZjAwSFFvOVdvdzNrZw?oc=5"
         }
       ]
     },
