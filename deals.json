@@ -1,8 +1,118 @@
 {
-  "updatedAt": "2026-12-24T03:19:26Z",
+  "updatedAt": "2026-12-25T03:18:11Z",
   "windowDays": 90,
-  "count": 73,
+  "count": 82,
   "deals": [
+    {
+      "id": "atomberg-innovation",
+      "name": "Atomberg Innovation",
+      "website": "atomberg.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=atomberg.com&sz=128",
+      "city": "Mumbai",
+      "stage": "Series A",
+      "amountUsdM": 9.76,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Mirae Asset Venture Investments (India)",
+        "Jungle Ventures"
+      ],
+      "fundedDate": "2026-12-24",
+      "useOfFunds": "Consumer appliances company Atomberg raised Series A funding to scale its innovative product lines.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+        }
+      ]
+    },
+    {
+      "id": "zouk",
+      "name": "Zouk",
+      "website": "zouk.co.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=zouk.co.in&sz=128",
+      "city": "Mumbai",
+      "stage": "Series C",
+      "amountUsdM": 8.93,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Tata Capital"
+      ],
+      "fundedDate": "2026-12-24",
+      "useOfFunds": "Lifestyle and fashion accessories brand Zouk raised Rs 75 crore in its Series C funding round to scale its business operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/"
+        }
+      ]
+    },
+    {
+      "id": "five-lasercut-metal-technology",
+      "name": "Five Lasercut Metal Technology",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.38,
+      "sector": "B2B Commerce",
+      "leadInvestors": [
+        "Negen Undiscovered Value Fund"
+      ],
+      "fundedDate": "2026-12-24",
+      "useOfFunds": "The company will use the proceeds to expand operations, invest in land, plant, and machinery, and meet working capital needs.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+        }
+      ]
+    },
+    {
+      "id": "five-lasercut",
+      "name": "Five Lasercut",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 2.2,
+      "sector": "B2B Commerce",
+      "leadInvestors": [
+        "Negen"
+      ],
+      "fundedDate": "2026-12-24",
+      "useOfFunds": "Precision engineering startup Five Lasercut raised funding to bolster its manufacturing capabilities and operations.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/"
+        }
+      ]
+    },
+    {
+      "id": "mainr-se",
+      "name": "Mainrōse",
+      "website": "",
+      "logoUrl": "",
+      "city": "Gurugram",
+      "stage": "Seed",
+      "amountUsdM": 1.79,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Unilever Ventures"
+      ],
+      "fundedDate": "2026-12-24",
+      "useOfFunds": "Mainrōse will use the seed funding to develop new products, strengthen product innovation, and expand distribution.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774"
+        }
+      ]
+    },
     {
       "id": "hocco",
       "name": "HOCCO",
@@ -59,27 +169,6 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405"
-        }
-      ]
-    },
-    {
-      "id": "zouk",
-      "name": "Zouk",
-      "website": "zouk.co.in",
-      "logoUrl": "https://www.google.com/s2/favicons?domain=zouk.co.in&sz=128",
-      "city": "Mumbai",
-      "stage": "Series C",
-      "amountUsdM": 8.93,
-      "sector": "Consumer / D2C",
-      "leadInvestors": [
-        "Tata Capital"
-      ],
-      "fundedDate": "2026-12-23",
-      "useOfFunds": "Lifestyle and fashion accessories brand Zouk raised Rs 75 crore in its Series C funding round to scale its business operations.",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
         }
       ]
     },
@@ -732,8 +821,8 @@
     {
       "id": "solara",
       "name": "SOLARA",
-      "website": "",
-      "logoUrl": "",
+      "website": "solarhome.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=solarhome.in&sz=128",
       "city": "Hyderabad",
       "stage": "Seed",
       "amountUsdM": 29.76,
@@ -1167,6 +1256,27 @@
       ]
     },
     {
+      "id": "atomcrest",
+      "name": "AtomCrest",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 1.19,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Speciale Invest"
+      ],
+      "fundedDate": "2026-12-10",
+      "useOfFunds": "AtomCrest raised pre-seed funding to build out its deeptech solutions and advance early-stage research.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXgxWkh6ZmFXTTBKUlBpaWlIWXZSRTVOUVVoa2QzUjVrQzIzRE9IOXZzak9SMFhDRExic2dDV0RldU1ZSkhZX01fa3ZGMVo5b2VzTTM5b0VJUF84cjhuSEdVdmdCQWo4NDJiYWt6cGJtNndMSDJxcUd0Q1A0MU5kdkQwdGhHMzE2c19YYllZWkViWFVRU3cwOFBVVEdpdWVLa3dkTFJuaELSAagBQVVfeXFMUEl4MVpIemZhV00wSlJQaWlpSFl2UkU1TlFVaGtkM1I1a0MyM0RPSDl2c2pPUjBYQ0RMYnNnQ1dEZXVNWUpIWV9NX2t2RjFaOW9lc00zOW9FSVBfOHI4bkhHVXZnQkFqODQyYmFrenBibTZ3TEgycXFHdENQNDFOZHZEMHRoRzMxNnNfWGJZWVpFYlhVUVN3MDhQVVRHaXVlS2t3ZExSbmhC?oc=5"
+        }
+      ]
+    },
+    {
       "id": "freshleaf-tea",
       "name": "Freshleaf Tea",
       "website": "freshleaf.in",
@@ -1247,6 +1357,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVdIBmwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "comify",
+      "name": "Comify",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Lenskart"
+      ],
+      "fundedDate": "2026-12-07",
+      "useOfFunds": "Comify builds AI customer engagement tools and raised maiden funding to accelerate product development.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGVxSThjWXFQSWN3Y3g1SXFNSTZ1eTlrdGxlRGloNHdJdlNXTjVQUC05UGFuOEtWU2JFc0QtNGZyRnQ3VHA0WWtDdkhIQk45c2ktNUZWTFB1NmV2NnAwUEduUmlMQ2xoRjVjSnhQQnRVOTFhcnJSZ0hzbjZRSHA1UnFYZDlHUk91Z3lENVV4ek5mQ2s0QzZ0U3hwU2pjX2p6TE5URmkzOTVVbF9mUDVTb2k2UHdld9IBtgFBVV95cUxNaGVxSThjWXFQSWN3Y3g1SXFNSTZ1eTlrdGxlRGloNHdJdlNXTjVQUC05UGFuOEtWU2JFc0QtNGZyRnQ3VHA0WWtDdkhIQk45c2ktNUZWTFB1NmV2NnAwUEduUmlMQ2xoRjVjSnhQQnRVOTFhcnJSZ0hzbjZRSHA1UnFYZDlHUk91Z3lENVV4ek5mQ2s0QzZ0U3hwU2pjX2p6TE5URmkzOTVVbF9mUDVTb2k2UHdldw?oc=5"
         }
       ]
     },
@@ -1483,6 +1614,48 @@
       ]
     },
     {
+      "id": "lakshya-aerotech",
+      "name": "Lakshya Aerotech",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.3,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Samkhyaa Group promoter"
+      ],
+      "fundedDate": "2026-11-25",
+      "useOfFunds": "Lakshya Aerotech raised seed funding to scale its aerospace and technology operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHV1LVZpV0wzYUljYjFsbXVHRTI4NWdpM2dWQ01ZRF9GVWZScGJfdDNjU1Y0T3JqbVA2bG9ZekVjTjhZYTNNYzF4MmtfckJETW04eTNVTG1YT0Nwb1RCUDlhX3VWY2NyUEpSeWZRdWFSdVpmVG9oUVMybU1mYmFwUmpjTVhVanB6SGVQdTBhTzlNTUUxT3EzZTRDbmRSSThFRlJzU2hzSTVlWU1aUnpYbdIBsAFBVV95cUxPSHV1LVZpV0wzYUljYjFsbXVHRTI4NWdpM2dWQ01ZRF9GVWZScGJfdDNjU1Y0T3JqbVA2bG9ZekVjTjhZYTNNYzF4MmtfckJETW04eTNVTG1YT0Nwb1RCUDlhX3VWY2NyUEpSeWZRdWFSdVpmVG9oUVMybU1mYmFwUmpjTVhVanB6SGVQdTBhTzlNTUUxT3EzZTRDbmRSSThFRlJzU2hzSTVlWU1aUnpYbQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "matters-ai",
+      "name": "Matters.AI",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Pre-Series A",
+      "amountUsdM": 13.1,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Tanglin Ventures"
+      ],
+      "fundedDate": "2026-11-23",
+      "useOfFunds": "Matters.AI develops AI solutions and raised pre-Series A capital to scale engineering and market reach.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFIzcmlpTkV0WjdqQW13ZkVBZ3hDejZMRm5pUURvdnNYZl8zU2p5UFZwQjk1dVNDTjZ6SUY3cm53VnhoZDFKanY4M3V5dnJSXzltWi1xaFZrOVU3UlB2aGx1QlQ5SHliamI2dGFVVHRDUjFsRHRoc3VXTDlfYTR4VTduc09leVVOeVZ2UklDbXR4aVhtVm1YNVRGWm1KNzR1ZzBGUHpfWnNuNWpDbVRMbUVSdUNxMkNFb0HSAboBQVVfeXFMUHhSM3JpaU5FdFo3akFtd2ZFQWd4Q3o2TEZuaVFEb3ZzWGZfM1NqeVBWcEI5NXVTQ042eklGN3Jud1Z4aGQxSmp2ODN1eXZyUl85bVotcWhWazlVN1JQdmhsdUJUOUh5YmpiNnRhVVR0Q1IxbER0aHN1V0w5X2E0eFU3bnNPZXlVTnlWdlJJQ210eGlYbVZtWDVURlptSjc0dWcwRlB6X1pzbjVqQ21UTG1FUnVDcTJDRW9B?oc=5"
+        }
+      ]
+    },
+    {
       "id": "inprime-finserv",
       "name": "InPrime Finserv",
       "website": "inprime.in",
@@ -1494,12 +1667,33 @@
       "leadInvestors": [
         "FMO"
       ],
-      "fundedDate": "2026-11-19",
+      "fundedDate": "2026-11-23",
       "useOfFunds": "InPrime Finserv provides credit to underbanked segments and raised Series B funding to expand lending operations.",
       "sources": [
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM25mMWxKMzNHMHNBNUxoWXVHOTZEOGtvbHpyN2dSMGx0Ymt1YW1pV1B0OUZTVlVxTmM3LWt5aVk4bE5wWTZnb1Q4elFyZGNEcFZZMjFnTXRHdVJoZllCbWNjZ3dZc2drZDBCS2M5QnBmUVlRWHpLUkdUQmY2UG5uRnpIaGtmVU84c1RJS1RwRjFrUENJMlVqZTY0TTZhbGRwb0HSAaIBQVVfeXFMTjNuZjFsSjMzRzBzQTVMaFl1Rzk2RDhrb2x6cjdnUjBsdGJrdWFtaVdQdDlGU1ZVcU5jNy1reWlZOGxOcFk2Z29UOHpRcmRjRHBWWTIxZ010R3VSaGZZQm1jY2d3WXNna2QwQktjOUJwZlFZUVh6S1JHVEJmNlBubkZ6SGhrZlVPOHNUSUtUcEYxa1BDSTJVamU2NE02YWxkcG9B?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "vituscare",
+      "name": "VitusCare",
+      "website": "vituscare.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=vituscare.com&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 3.0,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-11-19",
+      "useOfFunds": "VitusCare is a dialysis care provider that raised Series B funding to expand its clinical network.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbjF1a21lS1BXcldHZXAzaW5IMzUyTG5KbzhIcDgyWlV2SG8tNGJtbkVSczRFYlowS3Jad3k1ZWsxSFQ5UGxXVXR5dDdXYWhzVlZpdFd1b2t6anJsek1qa0ZHSjZnZzdacW1wOGN4bXFIdWlZUzd4TzBYLTJ0SThPYlAya3BEZGptZWRaRVhkVmNfeGtMdGVIUTZjNzhodTg1OFNN0gGjAUFVX3lxTE1uMXVrbWVLUFdyV0dlcDNpbkgzNTJMbkpvOEhwODJaVXZIby00Ym1uRVJzNEViWjBLclp3eTVlazFIVDlQbFdVdHl0N1dhaHNWVml0V3Vva3pqcmx6TWprRkdKNmdnN1pxbXA4Y3htcUh1aVlTN3hPMFgtMnRJOE9iUDJrcERkam1lZFpFWGRWY194a0x0ZUhRNmM3OGh1ODU4U00?oc=5"
         }
       ]
     },
