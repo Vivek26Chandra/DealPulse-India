@@ -1,8 +1,33 @@
 {
-  "updatedAt": "2026-12-25T03:18:11Z",
+  "updatedAt": "2026-12-26T03:13:42Z",
   "windowDays": 90,
-  "count": 82,
+  "count": 84,
   "deals": [
+    {
+      "id": "bergner-india",
+      "name": "Bergner India",
+      "website": "bergner.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=bergner.in&sz=128",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 29.76,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "A91 Partners"
+      ],
+      "fundedDate": "2026-12-25",
+      "useOfFunds": "Kitchenware brand Bergner India raised its maiden institutional funding round to fuel growth and business expansion.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3lEaGRtQjhtQl9LZ0NkVzZCeTg5Mlg2Q3plSFU4RGNiNGtYaGVNRk5RbDZqejhhdnh4WjFJaG51U3BzaW9zejZhN1JKdDhJdmozWVVqODQyc2Q5S0l2U1h2aWs2UHpQalBuOEF0a21OOTJkamRaWXJwajJNTklrMHNCSFEtVnJh?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848"
+        }
+      ]
+    },
     {
       "id": "atomberg-innovation",
       "name": "Atomberg Innovation",
@@ -17,7 +42,7 @@
         "Jungle Ventures"
       ],
       "fundedDate": "2026-12-24",
-      "useOfFunds": "Consumer appliances company Atomberg raised Series A funding to scale its innovative product lines.",
+      "useOfFunds": "Atomberg Innovation raised funds in its Series A round to scale operations and expand its consumer appliance product portfolio.",
       "sources": [
         {
           "name": "YourStory",
@@ -202,32 +227,11 @@
       ]
     },
     {
-      "id": "bergner-india",
-      "name": "Bergner India",
-      "website": "",
-      "logoUrl": "",
-      "city": "India",
-      "stage": "Seed",
-      "amountUsdM": 29.76,
-      "sector": "Consumer / D2C",
-      "leadInvestors": [
-        "A91 Partners"
-      ],
-      "fundedDate": "2026-12-22",
-      "useOfFunds": "Bergner India raised Rs 250 Cr from A91 Partners to accelerate its growth and market expansion.",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3lEaGRtQjhtQl9LZ0NkVzZCeTg5Mlg2Q3plSFU4RGNiNGtYaGVNRk5RbDZqejhhdnh4WjFJaG51U3BzaW9zejZhN1JKdDhJdmozWVVqODQyc2Q5S0l2U1h2aWs2UHpQalBuOEF0a21OOTJkamRaWXJwajJNTklrMHNCSFEtVnJh?oc=5"
-        }
-      ]
-    },
-    {
       "id": "metafin",
       "name": "Metafin",
       "website": "metafin.in",
       "logoUrl": "https://www.google.com/s2/favicons?domain=metafin.in&sz=128",
-      "city": "India",
+      "city": "Delhi NCR",
       "stage": "Series B",
       "amountUsdM": 16.2,
       "sector": "ClimateTech",
@@ -286,7 +290,7 @@
         "Capitar Ventures"
       ],
       "fundedDate": "2026-12-21",
-      "useOfFunds": "Yu Foods is a D2C instant food brand that raised fresh capital to scale operations and accelerate market reach.",
+      "useOfFunds": "Packaged foods brand Yu Foods raised funding to scale its distribution and enhance manufacturing infrastructure.",
       "sources": [
         {
           "name": "Inc42",
@@ -1717,6 +1721,48 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMNIBpwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "lemonpeel",
+      "name": "Lemonpeel",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 1.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "Shastra VC"
+      ],
+      "fundedDate": "2026-11-17",
+      "useOfFunds": "Lemonpeel is an AI video production startup that will use the funds to scale its AI-driven video creation platform and expand operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ1p2a2drbFFzVVJKam95Z1A1U2hmekV3ODVVemNad2d4MkdheWh0bUtzeU5oVGl3VF9MTW9DRW5wbmVFVWdjU1BXYlhsaU41VXNEcTE0cjFtc3lfclhlZmtVcl9feUZLSmtwR0EwS0Q3R1VmLU9rWGlwTVVYY2JuRkc0S1ptWG1hLVF0N0pWN2QyNWRwUVBna1NiX2pNV3BLbHVydW85Z1U3dDF0aTVzUFdCZG82Ni00Mnh0LTljR0UtZ9IBwgFBVV95cUxQQ1p2a2drbFFzVVJKam95Z1A1U2hmekV3ODVVemNad2d4MkdheWh0bUtzeU5oVGl3VF9MTW9DRW5wbmVFVWdjU1BXYlhsaU41VXNEcTE0cjFtc3lfclhlZmtVcl9feUZLSmtwR0EwS0Q3R1VmLU9rWGlwTVVYY2JuRkc0S1ptWG1hLVF0N0pWN2QyNWRwUVBna1NiX2pNV3BLbHVydW85Z1U3dDF0aTVzUFdCZG82Ni00Mnh0LTljR0UtZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "greenjoules",
+      "name": "Greenjoules",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 17.86,
+      "sector": "ClimateTech",
+      "leadInvestors": [
+        "Amazon"
+      ],
+      "fundedDate": "2026-11-11",
+      "useOfFunds": "Greenjoules develops green energy and biofuel solutions, and will use the capital to scale manufacturing and expand commercial operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWsxcVNEd092dTVDNXFSYi13UlE5dl9hcHllN2w3dHJqQk5hcEIwWWFJZF9JZ3Q1VGtjMy00QXc5WlFSeEdzNHR3c0tzUm1DSmpSTnhWcExEbTBNN1EySXZ6VnRmTFROVXNURFY4VUdWSF9JREpoOXE0VnY1b1RHZDNSSW5SR3hLVTVsSG5hUVJ2TE8yLTI3ZDRaOGxyZ01ick1PalRIbU9yblE5YzExa1hkdDZoTTZFenlacEtRejd5Wi1kSVHSAcYBQVVfeXFMTmlrMXFTRHdPdnU1QzVxUmItd1JROXZfYXB5ZTdsN3RyakJOYXBCMFlhSWRfSWd0NVRrYzMtNEF3OVpRUnhHczR0d3NLc1JtQ0pqUk54VnBMRG0wTTdRMkl2elZ0ZkxUTlVzVERWOFVHVkhfSURKaDlxNFZ2NW9UR2QzUkluUkd4S1U1bEhuYVFSdkxPMi0yN2Q0WjhscmdNYnJNT2pUSG1Pcm5ROWMxMWtYZHQ2aE02RXp5WnBLUXo3eVotZElR?oc=5"
         }
       ]
     },
