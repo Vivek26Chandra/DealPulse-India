@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-26T03:13:42Z",
+  "updatedAt": "2026-12-27T03:16:30Z",
   "windowDays": 90,
-  "count": 84,
+  "count": 86,
   "deals": [
+    {
+      "id": "tradomate",
+      "name": "Tradomate",
+      "website": "tradomate.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tradomate.com&sz=128",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 2.5,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Roots Ventures"
+      ],
+      "fundedDate": "2026-12-26",
+      "useOfFunds": "Tradomate is a fintech startup that provides stockbroking and investment services, and plans to use the funds to scale operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+        }
+      ]
+    },
     {
       "id": "bergner-india",
       "name": "Bergner India",
@@ -1323,6 +1344,27 @@
       ]
     },
     {
+      "id": "p-tal",
+      "name": "P-TAL",
+      "website": "ptal.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ptal.in&sz=128",
+      "city": "India",
+      "stage": "Pre-Series A",
+      "amountUsdM": 0.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-09",
+      "useOfFunds": "P-TAL revives traditional Indian metal craft through modern cookware and plans to utilize funds for growth.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0dUeW50OGJYei1xVXp0M1dDVHhNQ1dpZ1RSbGd6UXRRY2hhMG9EYlJLakt3djlUbkpfWllVcHp3aWluTkt3b3JpVlgzNlVRME1PNllxMFAzaWYyMnc5YlgwMTItclV0YWE5Wm02QWdMOVdfdU1RVkt6MXRWcVBORFd5VnNnR0lNbVZ3UG50V3lFcFFQUDlYdzdoZHFYRVpzbW1vc0lFNNIBpwFBVV95cUxPM0dUeW50OGJYei1xVXp0M1dDVHhNQ1dpZ1RSbGd6UXRRY2hhMG9EYlJLakt3djlUbkpfWllVcHp3aWluTkt3b3JpVlgzNlVRME1PNllxMFAzaWYyMnc5YlgwMTItclV0YWE5Wm02QWdMOVdfdU1RVkt6MXRWcVBORFd5VnNnR0lNbVZ3UG50V3lFcFFQUDlYdzdoZHFYRVpzbW1vc0lFNA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "earthen-energy",
       "name": "EarthEn Energy",
       "website": "",
@@ -1501,7 +1543,7 @@
       "amountUsdM": 27.0,
       "sector": "SaaS / AI",
       "leadInvestors": [
-        "Undisclosed"
+        "IndiaAI Mission"
       ],
       "fundedDate": "2026-12-01",
       "useOfFunds": "Soket AI develops artificial intelligence solutions and will use the seed funding to scale its AI infrastructure and team.",
@@ -1509,6 +1551,10 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WUkRVMnpqTS03UEZ1NTBraFdoTk5OTENfNjdxbTlMNWc1UnoySkUxeFZzWTlMTWw4VlBtVGwxWGxjNExKZXdRXzc1aldMUldEbW92UDJjVnhGLURQckc3WjhOQWRGLWNUOHhIcTVoNkpoSmRNdVHSAXZBVV95cUxPVlJEVTJ6ak0tN1BGdTUwa2hXaE5OTkxDXzY3cW05TDVnNVJ6MkpFMXhWc1k5TE1sOFZQbVRsMVhsYzRMSmV3UV83NWpXTFJXRG1vdlAyY1Z4Ri1EUHJHN1o4TkFkRi1jVDh4SHE1aDZKaEpkTXVR?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTJ3UjBjUURxRlRoX1RZZi1GUm1wRkh4eDBLY1FieGhld19Jd1lVSWZsNDRWMlNLVWpadlMzTTNPcHRQR25Kem10NGRqMTQyM0N4bzA2bTFXN2ZNOEpPakxzV2FMR3BmOWo3X1MySDRxZ3JBTFdub3pEOFlhRHdMRmNBS3k4c1ZRMlI5bGF3amlFQQ?oc=5"
         }
       ]
     },
