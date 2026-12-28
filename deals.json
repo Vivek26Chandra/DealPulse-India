@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T03:16:30Z",
+  "updatedAt": "2026-12-28T03:18:21Z",
   "windowDays": 90,
-  "count": 86,
+  "count": 87,
   "deals": [
     {
       "id": "tradomate",
@@ -1174,6 +1174,28 @@
       ]
     },
     {
+      "id": "frido",
+      "name": "Frido",
+      "website": "myfrido.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=myfrido.com&sz=128",
+      "city": "Mumbai",
+      "stage": "Series A",
+      "amountUsdM": 29.76,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Claypond Capital",
+        "OrbiMed"
+      ],
+      "fundedDate": "2026-12-11",
+      "useOfFunds": "Consumer health brand Frido raises Rs 250 crore to expand its orthotic and comfort product lines.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1dzSGVXMGRWaUZwNDctYjg3LWxJdjAxOGVrWHZHRDNsamVpNlVXRTZMWnJPVkxmV0FPekpQa3c2U2lmM3JiSFh6Slh2ZzkzM0xvbVhxUVJPRzdmWm5lT21qMlpWLXVOR1ZMaEhxZmhrcVM2dHBGa2tOaVhEaWhzOVBpZ3pFaXd6Wm9VamRNMGVOMU5DUlBMdXBUTkpmWmItVHFfNA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "qpiai",
       "name": "QpiAI",
       "website": "qpiai.tech",
@@ -1213,6 +1235,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnhpdG93bG9ULUcwQzZjdzJNeFpzRy0waHZtLW5FblhhcEozeXoxTTI3RU81bURWR29EYS1yOWREVTJKbzMybWN2NnNfUkdRYW4xa1R1RXMwd0xad1BsWFdFOEZpZlZVV3JIMTRib1RIbDZaQzBwZjVjMlJPdFU2YnBKSFRMSDQ?oc=5"
         }
       ]
     },
@@ -1624,8 +1650,8 @@
     {
       "id": "ripik-ai",
       "name": "Ripik.ai",
-      "website": "",
-      "logoUrl": "",
+      "website": "ripik.ai",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ripik.ai&sz=128",
       "city": "India",
       "stage": "Series B",
       "amountUsdM": 14.0,
@@ -1634,11 +1660,15 @@
         "Gaja Capital"
       ],
       "fundedDate": "2026-11-30",
-      "useOfFunds": "Ripik.ai provides AI-driven manufacturing optimization software and will use the funds to scale its operations and technology.",
+      "useOfFunds": "Ripik.ai builds manufacturing analytics software and plans to use the funding to scale operations and expand its product reach.",
       "sources": [
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvadIBmAFBVV95cUxNZVY3aTJ4WXg2VWUwdzBSeTljeDJSZ2t6eUxHZWdjWE52SVR4OTJRWVZ1a3UzbGlPVXZtVVdEMDJ0Rnp4c29jNndjcm5mNE1zLWdiLTlVZlV3cHFZbGhFR2xLSFU0WWdOMHNUTjlDTXluSzRoZkpCb0txeWRiOFhvNGVCMk03V2JIUE5MRE05cDJGWlVFZ3VvaQ?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenZqRWxLLU54d19uS2g1ZGx1Sngxb2tOWDhzZVBBdFBTZXNGYlIxdEFwWHd2RTh5UWkybHNMV19oZ01EX1JkLW1WRy1ieXJuOS1aWkdWeTUtUDNUVmpXc3BzNVcxVFZhN1Z6RUxmTkdnY01lN3hXV015S0hfYTJ1NmZMUEZwbGJQa1ppc1FLc3JXQ1lSd1ctSGUwQQ?oc=5"
         }
       ]
     },
