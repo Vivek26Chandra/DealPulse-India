@@ -1,8 +1,63 @@
 {
-  "updatedAt": "2026-12-28T03:18:21Z",
+  "updatedAt": "2026-12-29T04:33:26Z",
   "windowDays": 90,
-  "count": 87,
+  "count": 88,
   "deals": [
+    {
+      "id": "unmannd",
+      "name": "Unmannd",
+      "website": "",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 5.2,
+      "sector": "DeepTech",
+      "leadInvestors": [
+        "Accel",
+        "Speciale Invest"
+      ],
+      "fundedDate": "2026-12-28",
+      "useOfFunds": "UNMANND develops aerial interceptor systems and will use the capital to support the transition of FURY from proof of concept to customer deployment.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+        }
+      ]
+    },
+    {
+      "id": "kleenest",
+      "name": "KleeNest",
+      "website": "",
+      "logoUrl": "",
+      "city": "Gurugram",
+      "stage": "Seed",
+      "amountUsdM": 2.4,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Sharrp Ventures"
+      ],
+      "fundedDate": "2026-12-28",
+      "useOfFunds": "KleeNest sells home and fabric care products, and plans to use the seed funding to expand its homecare portfolio and strengthen brand presence.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941"
+        }
+      ]
+    },
     {
       "id": "tradomate",
       "name": "Tradomate",
@@ -945,27 +1000,6 @@
       ]
     },
     {
-      "id": "unmannd",
-      "name": "Unmannd",
-      "website": "",
-      "logoUrl": "",
-      "city": "India",
-      "stage": "Seed",
-      "amountUsdM": 5.2,
-      "sector": "DeepTech",
-      "leadInvestors": [
-        "Accel"
-      ],
-      "fundedDate": "2026-12-15",
-      "useOfFunds": "Unmannd is a defence technology startup that raised this seed round to advance its proprietary technology and expand operations.",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
-        }
-      ]
-    },
-    {
       "id": "creme-castle",
       "name": "Creme Castle",
       "website": "",
@@ -1230,7 +1264,7 @@
         "Elevation Capital"
       ],
       "fundedDate": "2026-12-11",
-      "useOfFunds": "ZFunds is a wealthtech startup that plans to use the Series A funding to scale its operations and enhance its platform capabilities.",
+      "useOfFunds": "ZFunds operates a wealthtech platform and will direct the Series A funds toward user acquisition and expanding its financial product offerings.",
       "sources": [
         {
           "name": "Entrackr",
