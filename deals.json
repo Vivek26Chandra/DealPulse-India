@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T04:33:26Z",
+  "updatedAt": "2026-12-30T03:19:52Z",
   "windowDays": 90,
-  "count": 88,
+  "count": 89,
   "deals": [
     {
       "id": "unmannd",
@@ -30,6 +30,29 @@
         {
           "name": "YourStory",
           "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+        }
+      ]
+    },
+    {
+      "id": "uppercase",
+      "name": "Uppercase",
+      "website": "uppercaseoin.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=uppercaseoin.com&sz=128",
+      "city": "Mumbai",
+      "stage": "Series B",
+      "amountUsdM": 3.46,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Equentis",
+        "India Accelerator",
+        "Accel India"
+      ],
+      "fundedDate": "2026-12-28",
+      "useOfFunds": "Uppercase is a D2C luggage brand utilizing the fresh capital for ongoing business expansion and operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
         }
       ]
     },
@@ -582,7 +605,7 @@
         "Chiratae Ventures"
       ],
       "fundedDate": "2026-12-18",
-      "useOfFunds": "WealthQ operates an AI-powered wealthtech platform and will deploy the maiden seed funds for business scaling.",
+      "useOfFunds": "WealthQ is a wealth management startup that will deploy the seed capital to scale its financial advisory and tech platform.",
       "sources": [
         {
           "name": "Entrackr",
@@ -865,7 +888,7 @@
         "Peak XV"
       ],
       "fundedDate": "2026-12-16",
-      "useOfFunds": "Kello has built an AI-powered people search platform and will use the funds for global expansion and further product development.",
+      "useOfFunds": "Kello builds an AI-driven recruiting platform and will use the seed funding to expand product capabilities and engineering talent.",
       "sources": [
         {
           "name": "Entrackr",
@@ -1294,6 +1317,10 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYURjSWtsa1NxYTVqeEc0TGpfa1h0Rk80dVE1LTFVbm52TndwUTRMWG5SUkM1ci13eFZjemxGVllZNldpUzlrMldMSEFMRkJXdjBQQTZfS1FPcWFKdTk3VzduYTBub1VrMWRPOHZGb0JhSjVRYUhmZzAyR2wxZTNZa0t3VmJwSHZtTWRleHN2X2nSAZABQVVfeXFMTmFEY0lrbGtTcWE1anhHNExqX2tYdEZPNHVRNS0xVW5udk53cFE0TFhuUlJDNXItd3hWY3psRlZZWTZXaVM5azJXTEhBTEZCV3YwUEE2X0tRT3FhSnU5N1c3bmEwbm9VazFkTzh2Rm9CYUo1UWFIZmcwMkdsMWUzWWtLd1ZicEh2bU1kZXhzdl9p?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVBob29xYlhFLWZwNWptZExEQW82QTJJUURXUzdzWGNLQldIYzlNUkdnam1FUXo0b2VEekRnWTFjYnJaZ1JNUzR6NHdLNmNWamVjb0JUUVJ6ZkJuQW1jOEtQV2VrLTdvczJlekUyWUttbXNLZFphanpXYXhaRGJjcnpRY1lybEZxNU0wVmF5dmYyWmstZDd1Zk5tMA?oc=5"
         }
       ]
     },
@@ -1316,6 +1343,10 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlNSDNYWU5sQnVBRXRubTc1ZzlLdzFTblZjSENzb3lNZ3VmXy1mWmVzdXhwdERxN3FabmpKSlF1a0YtVWppdHp5VTZ3M2cwamc3THNiZURwdWJNOVVwbmx5OGRGUTA3TVFEM0pwOU1LSlJUaGdaNFNJUnFzbi1IMU5Zelk0LUlYX3B2cFVldzRoY0hXaV9iTkN6WTc4eUQxZjlfb2FtNXVUaVNWeW5JVEtxYTZZVFFXYnh30gG7AUFVX3lxTE11WU1IM1hZTmxCdUFFdG5tNzVnOUt3MVNuVmNIQ3NveU1ndWZfLWZaZXN1eHB0RHE3cVpuakpKUXVrRi1Vaml0enlVNnczZzBqZzdMc2JlRHB1Yk05VXBubHk4ZEZRMDdNUUQzSnA5TUtKUlRoZ1o0U0lScXNuLUgxTll6WTQtSVhfcHZwVWV3NGhjSFdpX2JOQ3pZNzh5RDFmOV9vYW01dVRpU1Z5bklUS3FhNllUUVdieHc?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjA4WE15bTBKX3k5YWlBRURpQkloeGsyTE9rYTFzbHRRcDVNbXFENC1obGZ0WmN0NmcxeGV2UHRUR25OTkNTVi1SMXp4cExLSW5HeWF1QW4yVWpjZjltOE54VTFLT2pOeUtmZnJ4NGZtUUozLUZoa0pGZlZRTGIxdmlJSF8zUUw3b2czYmtfYk5ub1BnZkpfb2k2N05tN21K?oc=5"
         }
       ]
     },
@@ -1492,7 +1523,7 @@
       "name": "FarMart",
       "website": "farmart.co",
       "logoUrl": "https://www.google.com/s2/favicons?domain=farmart.co&sz=128",
-      "city": "India",
+      "city": "Gurugram",
       "stage": "Series C",
       "amountUsdM": 35.0,
       "sector": "AgriTech",
@@ -1500,11 +1531,15 @@
         "Undisclosed"
       ],
       "fundedDate": "2026-12-03",
-      "useOfFunds": "Agrifood services platform FarMart raised $35 Mn in Series C funding to expand its digital supply chain network.",
+      "useOfFunds": "FarMart is a B2B agritech platform that uses the funds to expand its supply chain network and technology infrastructure.",
       "sources": [
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWpqWmQ1LXBOVVFkbUpRd01XdWd0bXlKbk5CaGlIdGF5SG9kRThRVmNQOHN5VndqZnhld3hwNWx5cTVWVWRtZGxfN2xuRENFYkx2QjlNbWl3NWZBWlVWcHJEdjRpSnRMLU01bkduN1dndjFFWDVyOHR1UmN3WEZXeFp6WDJyakUydzFkdmEtd0U0SzUwMWxJbi1lSXZ5cndJV3fSAaIBQVVfeXFMTWlqalpkNS1wTlVRZG1KUXdNV3VndG15Sm5OQmhpSHRheUhvZEU4UVZjUDhzeVZ3amZ4ZXd4cDVseXE1VlVkbWRsXzdsbkRDRWJMdkI5TW1pdzVmQVpVVnByRHY0aUp0TC1NNW5HbjdXZ3YxRVg1cjh0dVJjd1hGV3haelgycmpFMncxZHZhLXdFNEs1MDFsSW4tZUl2eXJ3SVd3?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNCeWg2TlBrWTZ6UTl0Ym0wQVlQSmpLaklvLWFUNFpoY2d3MVEwckkyRXJ5U2hDRXZFSEFXdk4xZV95LTEyQzRXQ1VKVS1fam9aSlJWSWpMNXNTZkE1MW1oaG9yVDVSTEhsd2xYdm51WmxJVDE0Tjk5eVROdkxjcnVRZkVWSURJYzdpN05vMlk4ZEU?oc=5"
         }
       ]
     },
