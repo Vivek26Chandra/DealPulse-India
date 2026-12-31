@@ -1,8 +1,51 @@
 {
-  "updatedAt": "2026-12-30T03:19:52Z",
+  "updatedAt": "2026-12-31T03:20:51Z",
   "windowDays": 90,
-  "count": 89,
+  "count": 93,
   "deals": [
+    {
+      "id": "dvar-ai",
+      "name": "Dvar AI",
+      "website": "",
+      "logoUrl": "",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 6.0,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "General Catalyst",
+        "Picus Capital"
+      ],
+      "fundedDate": "2026-12-30",
+      "useOfFunds": "Dvar AI builds AI infrastructure and plans to use its maiden pre-seed funding to drive its initial growth and operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614"
+        }
+      ]
+    },
+    {
+      "id": "masai-school",
+      "name": "Masai School",
+      "website": "masaischool.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=masaischool.com&sz=128",
+      "city": "Bengaluru",
+      "stage": "Series B",
+      "amountUsdM": 4.43,
+      "sector": "EdTech",
+      "leadInvestors": [
+        "Saral Incorporated VCC"
+      ],
+      "fundedDate": "2026-12-29",
+      "useOfFunds": "Masai School provides outcome-based tech education and is raising fresh capital to expand its programs.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280"
+        }
+      ]
+    },
     {
       "id": "unmannd",
       "name": "Unmannd",
@@ -605,7 +648,7 @@
         "Chiratae Ventures"
       ],
       "fundedDate": "2026-12-18",
-      "useOfFunds": "WealthQ is a wealth management startup that will deploy the seed capital to scale its financial advisory and tech platform.",
+      "useOfFunds": "WealthQ provides wealth management solutions and plans to deploy its seed funding to scale operations and expand its product offerings.",
       "sources": [
         {
           "name": "Entrackr",
@@ -888,7 +931,7 @@
         "Peak XV"
       ],
       "fundedDate": "2026-12-16",
-      "useOfFunds": "Kello builds an AI-driven recruiting platform and will use the seed funding to expand product capabilities and engineering talent.",
+      "useOfFunds": "Kello builds an AI-powered recruiting platform and will utilize the seed funding to enhance its recruitment technology and expand its team.",
       "sources": [
         {
           "name": "Entrackr",
@@ -1431,6 +1474,10 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU25kOWJ3SWNmZ2RXdWp3aEZ0TVJjMmJiTXZjbW84V2tGa2RVQW1OSVZuY1VkeWdwY0haWjZwWlRLRWMwalJHcmlYUFBrOTNzVTBoaXU5WnpOOGZEeHgwNmo3RVhCb3pCOWI1aEFreWVyXy1yVjBnTnZpMk9WWWdPVFV0OTk0MlhqZ0NacmNlcFVXSi00eWQ3dWFJdUg2ZG8?oc=5"
         }
       ]
     },
@@ -1519,6 +1566,31 @@
       ]
     },
     {
+      "id": "isomorph",
+      "name": "Isomorph",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 3.5,
+      "sector": "SaaS / AI",
+      "leadInvestors": [
+        "RTP Global"
+      ],
+      "fundedDate": "2026-12-04",
+      "useOfFunds": "Enterprise technology startup Isomorph raised $3.5 Mn in a seed round led by RTP Global to develop its enterprise solutions.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEhNNDZ6V3JqY2gxR3cyNW5uLWh4c1A5OEI5bHd2MWRYRWFLU2s3bjBWVHRLQVB6THczZTN0WUQ0ZW9xZmdaQU9TcGYzQVRvOVNFaTlPcDN3VzE4aFVoTVl6SUI3MElBQUxBMzMwOTdWZ3hwYjJkSFY4RnM3XzY5c3Y1MDEyYjktYUNSODFiaFVBWk5nV2tpMnV0a3lGYzE1RFowSjNxU3FrS05GT1pjcUtxQ0jSAbQBQVVfeXFMUHhITTQ2eldyamNoMUd3MjVubi1oeHNQOThCOWx3djFkWEVhS1NrN24wVlR0S0FQekx3M2UzdFlENGVvcWZnWkFPU3BmM0FUbzlTRWk5T3Azd1cxOGhVaE1ZeklCNzBJQUFMQTMzMDk3Vmd4cGIyZEhWOEZzN182OXN2NTAxMmI5LWFDUjgxYmhVQVpOZ1draTJ1dGt5RmMxNURaMEozcVNxa0tORk9aY3FLcUNI?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WY1F2WEpYT0xQSGNMd192MnZvSGY5cll3eHhZRldNRzBmQTItcldKZ19fQ1ozMU5VVDBjY0doTTR0UC1qMmN1c3V4TFNWRXZuSklZcVNmb04xRDVVc2k2TWJ5dGFkRzlCUzlYai1CemstMzV6VGd3ajFIdTIyOTg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "farmart",
       "name": "FarMart",
       "website": "farmart.co",
@@ -1540,27 +1612,6 @@
         {
           "name": "YourStory",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVNCeWg2TlBrWTZ6UTl0Ym0wQVlQSmpLaklvLWFUNFpoY2d3MVEwckkyRXJ5U2hDRXZFSEFXdk4xZV95LTEyQzRXQ1VKVS1fam9aSlJWSWpMNXNTZkE1MW1oaG9yVDVSTEhsd2xYdm51WmxJVDE0Tjk5eVROdkxjcnVRZkVWSURJYzdpN05vMlk4ZEU?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "isomorph",
-      "name": "Isomorph",
-      "website": "",
-      "logoUrl": "",
-      "city": "India",
-      "stage": "Seed",
-      "amountUsdM": 3.5,
-      "sector": "SaaS / AI",
-      "leadInvestors": [
-        "RTP Global"
-      ],
-      "fundedDate": "2026-12-03",
-      "useOfFunds": "Enterprise technology startup Isomorph raised $3.5 Mn in a seed round led by RTP Global to develop its enterprise solutions.",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEhNNDZ6V3JqY2gxR3cyNW5uLWh4c1A5OEI5bHd2MWRYRWFLU2s3bjBWVHRLQVB6THczZTN0WUQ0ZW9xZmdaQU9TcGYzQVRvOVNFaTlPcDN3VzE4aFVoTVl6SUI3MElBQUxBMzMwOTdWZ3hwYjJkSFY4RnM3XzY5c3Y1MDEyYjktYUNSODFiaFVBWk5nV2tpMnV0a3lGYzE1RFowSjNxU3FrS05GT1pjcUtxQ0jSAbQBQVVfeXFMUHhITTQ2eldyamNoMUd3MjVubi1oeHNQOThCOWx3djFkWEVhS1NrN24wVlR0S0FQekx3M2UzdFlENGVvcWZnWkFPU3BmM0FUbzlTRWk5T3Azd1cxOGhVaE1ZeklCNzBJQUFMQTMzMDk3Vmd4cGIyZEhWOEZzN182OXN2NTAxMmI5LWFDUjgxYmhVQVpOZ1draTJ1dGt5RmMxNURaMEozcVNxa0tORk9aY3FLcUNI?oc=5"
         }
       ]
     },
@@ -1604,6 +1655,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhtdlFVZmozOVRMZTJIUExJSFhOeEEyT0JzR1FVa0ZjeE04YnctR184S1RKU2hPb2x0R1RUb25COGZrY3JGVEJPMFRZSWJSR0VwUmdIUU1UN0RLbjlHNTdjMzhSUEFYWHBrS1BWeDRKNnNPazN6QnBxdUFLNEYzTy10cnYyR29HOFVpUThRbmp4X0JVWFpsNnlRRkpma1RrTUJlYzU5YlhkM1FfZXfSAa4BQVVfeXFMTXc4bXZRVWZqMzlUTGUySFBMSUhYTnhBMk9Cc0dRVWtGY3hNOGJ3LUdfOEtUSlNoT29sdEdUVG9uQjhma2NyRlRCTzBUWUliUkdFcFJnSFFNVDdES245RzU3YzM4UlBBWFhwa0tQVng0SjZzT2szekJwcXVBSzRGM08tdHJ2MkdvRzhVaVE4UW5qeF9CVVhabDZ5UUZKZmtUa01CZWM1OWJYZDNRX2V3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "handypanda",
+      "name": "HandyPanda",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Seed",
+      "amountUsdM": 0.89,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Stargazer Fund"
+      ],
+      "fundedDate": "2026-12-02",
+      "useOfFunds": "HandyPanda raised Rs 7.5 Cr in seed funding led by Stargazer Fund to expand its service operations.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUN6Q0FZUnRfMXlIYzZLV2NzMHJlekdzcVpjZ0FHNGhHT0tRRTFSMXBzdGZzU0tqaHhzQjVnaUdpakUyRVhXVHE0MFI4MDZrektTWlRGQmtYRnJGMzh0ZmxvdEtUSEZ4cGpOUF9LZnFJbTN0RnhoT0N2eW9IdFhlZFplamZMM1Nqd3g4VTN4Q1otUG9xM3c?oc=5"
         }
       ]
     },
@@ -1992,6 +2064,27 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXRPX1NTcVdPR0tFSHhFeUhDQU04dXIzQ3lvNHI5eXIwSGtWQ2dPQ0l6WU4xTjBBM2pKNmFDNTFXNUgxSWpvaUdvMDBvd3ZyREtGUFo2bHp4aEh5TDlZSHpfTV9McTlvcEFKeTdZdTlvSE1YWTNBQ0NhRzIwUGxCRkI5UmhIRnUtbDdtWW1yX1JhUEx0SVJlOER3RTFKczFqR3huYW53TnllS05HaXVz0gGvAUFVX3lxTE9tdE9fU1NxV09HS0VIeEV5SENBTTh1cjNDeW80cjl5cjBIa1ZDZ09DSXpZTjFOMEEzako2YUM1MVc1SDFJam9pR28wMG93dnJES0ZQWjZsenhoSHlMOVlIel9NX0xxOW9wQUp5N1l1OW9ITVhZM0FDQ2FHMjBQbEJGQjlSaEhGdS1sN21ZbXJfUmFQTHRJUmU4RHdFMUpzMWpHeG5hbndOeWVLTkdpdXM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "even-healthcare",
+      "name": "Even Healthcare",
+      "website": "even.in",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=even.in&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 50.0,
+      "sector": "HealthTech",
+      "leadInvestors": [
+        "Khosla Ventures"
+      ],
+      "fundedDate": "2026-10-19",
+      "useOfFunds": "Even Healthcare raised $50M in a Series B round led by Khosla Ventures to expand its managed healthcare services.",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUQtTTI2SXBTTk9tWkU5VkdGcUdGNHozbnZWY0xqVVNpeW9qZkl5R3NMLUVWTktZSTREYllrc1dSbDhQTXZPMERTZWFPN2RmYVlLWFducVJubTA1elF0ZVE1ckdaRWhCZXpJS0hfU2QwR0p5V3pqWWEwQXpXN3BPOGVEdUFrUFhFM0U3TENodDNBLU9iaDNjX3A4SDBIZw?oc=5"
         }
       ]
     },
