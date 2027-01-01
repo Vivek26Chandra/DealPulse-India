@@ -1,8 +1,76 @@
 {
-  "updatedAt": "2026-12-31T03:20:51Z",
+  "updatedAt": "2027-01-01T03:18:16Z",
   "windowDays": 90,
-  "count": 93,
+  "count": 95,
   "deals": [
+    {
+      "id": "procmart",
+      "name": "ProcMart",
+      "website": "procmart.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=procmart.com&sz=128",
+      "city": "India",
+      "stage": "Series B",
+      "amountUsdM": 5.3,
+      "sector": "B2B Commerce",
+      "leadInvestors": [
+        "Fundamentum",
+        "Alteria Capital"
+      ],
+      "fundedDate": "2026-12-31",
+      "useOfFunds": "ProcMart operates a B2B procurement marketplace and raised this funding to support its ongoing business growth.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+        }
+      ]
+    },
+    {
+      "id": "tradomate",
+      "name": "Tradomate",
+      "website": "tradomate.com",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=tradomate.com&sz=128",
+      "city": "Bengaluru",
+      "stage": "Seed",
+      "amountUsdM": 2.5,
+      "sector": "FinTech",
+      "leadInvestors": [
+        "Roots Ventures"
+      ],
+      "fundedDate": "2026-12-31",
+      "useOfFunds": "Tradomate is a fintech startup that provides stockbroking and investment services, and plans to use the funds to scale operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
+        }
+      ]
+    },
+    {
+      "id": "drivers4me",
+      "name": "Drivers4Me",
+      "website": "",
+      "logoUrl": "",
+      "city": "Kolkata",
+      "stage": "Pre-Series A",
+      "amountUsdM": 2.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Undisclosed"
+      ],
+      "fundedDate": "2026-12-31",
+      "useOfFunds": "Drivers4Me is a driver booking platform and will use the funds to scale its operations.",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+        }
+      ]
+    },
     {
       "id": "dvar-ai",
       "name": "Dvar AI",
@@ -121,27 +189,6 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941"
-        }
-      ]
-    },
-    {
-      "id": "tradomate",
-      "name": "Tradomate",
-      "website": "tradomate.com",
-      "logoUrl": "https://www.google.com/s2/favicons?domain=tradomate.com&sz=128",
-      "city": "Bengaluru",
-      "stage": "Seed",
-      "amountUsdM": 2.5,
-      "sector": "FinTech",
-      "leadInvestors": [
-        "Roots Ventures"
-      ],
-      "fundedDate": "2026-12-26",
-      "useOfFunds": "Tradomate is a fintech startup that provides stockbroking and investment services, and plans to use the funds to scale operations.",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
         }
       ]
     },
@@ -408,7 +455,8 @@
       "sector": "HealthTech",
       "leadInvestors": [
         "Nirmal Gehlot",
-        "Tarun Gehlot"
+        "Tarun Gehlot",
+        "Utkarsh Classes founders"
       ],
       "fundedDate": "2026-12-22",
       "useOfFunds": "Zoomedo is a healthcare startup building an AI-powered patient care assistant, and will use the funds to expand presence in Jaipur and strengthen surgeon networks.",
@@ -1814,6 +1862,29 @@
       ]
     },
     {
+      "id": "henfruit",
+      "name": "Henfruit",
+      "website": "",
+      "logoUrl": "",
+      "city": "India",
+      "stage": "Series A",
+      "amountUsdM": 15.0,
+      "sector": "Consumer / D2C",
+      "leadInvestors": [
+        "Lok Capital",
+        "DSG",
+        "RPSG Capital"
+      ],
+      "fundedDate": "2026-11-27",
+      "useOfFunds": "Henfruit builds consumer products and will use the Series A capital to scale its brand presence and operations.",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMNIBpwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMA?oc=5"
+        }
+      ]
+    },
+    {
       "id": "osso",
       "name": "OSSO",
       "website": "",
@@ -1915,29 +1986,6 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbjF1a21lS1BXcldHZXAzaW5IMzUyTG5KbzhIcDgyWlV2SG8tNGJtbkVSczRFYlowS3Jad3k1ZWsxSFQ5UGxXVXR5dDdXYWhzVlZpdFd1b2t6anJsek1qa0ZHSjZnZzdacW1wOGN4bXFIdWlZUzd4TzBYLTJ0SThPYlAya3BEZGptZWRaRVhkVmNfeGtMdGVIUTZjNzhodTg1OFNN0gGjAUFVX3lxTE1uMXVrbWVLUFdyV0dlcDNpbkgzNTJMbkpvOEhwODJaVXZIby00Ym1uRVJzNEViWjBLclp3eTVlazFIVDlQbFdVdHl0N1dhaHNWVml0V3Vva3pqcmx6TWprRkdKNmdnN1pxbXA4Y3htcUh1aVlTN3hPMFgtMnRJOE9iUDJrcERkam1lZFpFWGRWY194a0x0ZUhRNmM3OGh1ODU4U00?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "henfruit",
-      "name": "Henfruit",
-      "website": "",
-      "logoUrl": "",
-      "city": "India",
-      "stage": "Series A",
-      "amountUsdM": 15.0,
-      "sector": "Consumer / D2C",
-      "leadInvestors": [
-        "Lok Capital",
-        "DSG",
-        "RPSG Capital"
-      ],
-      "fundedDate": "2026-11-18",
-      "useOfFunds": "Henfruit is an egg brand that raised funding to scale its supply chain and distribution network.",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMNIBpwFBVV95cUxNTTgxQ0h4dVZuU1h2bzhhVVNVTTVoWnEyamlUX05xQzdNX0RTSFVPajgxM2ZKaENqcFJJLTJqZUl3eUlWR2YxTDg0WWtPUDZJTHI5LWxZMmQzQlRlODl2NEZUNG5tOGhsNGwxa1M0eW9ud0hJQ2t3NC1zVDV2V1BTWXc1Z2NmWmoxSUpCbm9TYWdPemxhQUh5NlBLckJCWjVCUmg4ejllMA?oc=5"
         }
       ]
     },
