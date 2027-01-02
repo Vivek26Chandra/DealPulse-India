@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:18:16Z",
+  "updatedAt": "2027-01-02T03:13:48Z",
   "windowDays": 90,
   "count": 95,
   "deals": [
@@ -128,7 +128,7 @@
         "Speciale Invest"
       ],
       "fundedDate": "2026-12-28",
-      "useOfFunds": "UNMANND develops aerial interceptor systems and will use the capital to support the transition of FURY from proof of concept to customer deployment.",
+      "useOfFunds": "UNMANND builds aerial interceptor systems and will use the fresh capital to advance the deployment of its FURY aerial interceptor system and strengthen engineering.",
       "sources": [
         {
           "name": "Entrackr",
@@ -979,7 +979,7 @@
         "Peak XV"
       ],
       "fundedDate": "2026-12-16",
-      "useOfFunds": "Kello builds an AI-powered recruiting platform and will utilize the seed funding to enhance its recruitment technology and expand its team.",
+      "useOfFunds": "Kello is an AI-powered recruiting platform and will use the seed funding to enhance its AI matching algorithms and expand its market presence.",
       "sources": [
         {
           "name": "Entrackr",
@@ -1939,11 +1939,15 @@
         "Tanglin Ventures"
       ],
       "fundedDate": "2026-11-23",
-      "useOfFunds": "Matters.AI develops AI solutions and raised pre-Series A capital to scale engineering and market reach.",
+      "useOfFunds": "Enterprise data security startup Matters.AI will use the pre-Series A funding to scale its technology platform and expand operations.",
       "sources": [
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFIzcmlpTkV0WjdqQW13ZkVBZ3hDejZMRm5pUURvdnNYZl8zU2p5UFZwQjk1dVNDTjZ6SUY3cm53VnhoZDFKanY4M3V5dnJSXzltWi1xaFZrOVU3UlB2aGx1QlQ5SHliamI2dGFVVHRDUjFsRHRoc3VXTDlfYTR4VTduc09leVVOeVZ2UklDbXR4aVhtVm1YNVRGWm1KNzR1ZzBGUHpfWnNuNWpDbVRMbUVSdUNxMkNFb0HSAboBQVVfeXFMUHhSM3JpaU5FdFo3akFtd2ZFQWd4Q3o2TEZuaVFEb3ZzWGZfM1NqeVBWcEI5NXVTQ042eklGN3Jud1Z4aGQxSmp2ODN1eXZyUl85bVotcWhWazlVN1JQdmhsdUJUOUh5YmpiNnRhVVR0Q1IxbER0aHN1V0w5X2E0eFU3bnNPZXlVTnlWdlJJQ210eGlYbVZtWDVURlptSjc0dWcwRlB6X1pzbjVqQ21UTG1FUnVDcTJDRW9B?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT081Q194V2NINDNvckV5aTRXekNMRjlKSGlDdTh2Mi1NaEJkYWdJdWwwaktzTDgzMlgtcFhuV1FzYXFWZGs1VjlmMG43M2d5SUpnTjcxcWJBelIwY2tUcllCNlZMSS1OaWNUbWVaX3MtaENvZk5QRlgyNmpQNkFTT1pURWF3ZFNJS0djRFh5dlBKWUtHYzhDcXAyWkZjQW9SOUVLZnhDbWFwcXBtakE?oc=5"
         }
       ]
     },
@@ -1960,7 +1964,7 @@
         "FMO"
       ],
       "fundedDate": "2026-11-23",
-      "useOfFunds": "InPrime Finserv provides credit to underbanked segments and raised Series B funding to expand lending operations.",
+      "useOfFunds": "InPrime Finserv will use the Series B capital to grow its lending portfolio and expand financial services for underserved segments.",
       "sources": [
         {
           "name": "Entrackr",
